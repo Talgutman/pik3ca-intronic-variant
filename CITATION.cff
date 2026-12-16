@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this versioned software release when using the analysis code."
+type: software
+title: "PIK3CA intronic-variant manuscript analysis code"
+version: 1.0.0
+date-released: 2026-12-16
+authors:
+  - family-names: Gutman
+    given-names: Tal
+  - family-names: Zarai
+    given-names: Yoram
+  - family-names: Dassa
+    given-names: Liat
+  - family-names: Feuer
+    given-names: Cynthia
+  - family-names: Tuller
+    given-names: Tamir
+repository-code: "https://github.com/Talgutman/pik3ca-intronic-variant"
+url: "https://github.com/Talgutman/pik3ca-intronic-variant/releases/tag/v1.0.0"
+license-url: "https://github.com/Talgutman/pik3ca-intronic-variant/blob/v1.0.0/LICENSE"

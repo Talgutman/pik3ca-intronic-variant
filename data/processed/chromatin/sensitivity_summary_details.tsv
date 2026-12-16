@@ -1,0 +1,16 @@
+analysis	population	total_experiments_retained	n	above_one	percent_above_one	median_enrichment
+Primary	biosample_groups	333	194	173	89.17525773195877	2.060427413411938
+Primary	lung	333	10	9	90	2.416366062163364
+Primary	breast_mammary	333	7	7	100	2.575516693163752
+Stringent coverage	biosample_groups	325	190	171	90	2.060427413411938
+Stringent coverage	lung	325	9	9	100	2.798833819241982
+Stringent coverage	breast_mammary	325	7	7	100	2.575516693163752
+K562 alternative file	biosample_groups	333	194	173	89.17525773195877	2.060427413411938
+K562 alternative file	lung	333	10	9	90	2.416366062163364
+K562 alternative file	breast_mammary	333	7	7	100	2.575516693163752
+K562 experiment excluded	biosample_groups	332	194	173	89.17525773195877	2.060427413411938
+K562 experiment excluded	lung	332	10	9	90	2.416366062163364
+K562 experiment excluded	breast_mammary	332	7	7	100	2.575516693163752
+ENCODE audit clean	biosample_groups	255	144	135	93.75	2.292199488491049
+ENCODE audit clean	lung	255	9	9	100	2.453397474443777
+ENCODE audit clean	breast_mammary	255	3	3	100	2.752293577981651

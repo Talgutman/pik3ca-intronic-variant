@@ -1,0 +1,52 @@
+[
+  {
+    "file": "Supplementary_Data_S10_Xenograft_treatment.xlsx",
+    "bytes": 159285,
+    "sha256": "6871fbf46d96648079faf3893e24be4e6eca4fe8fbd5cc33acb548ac543e1cf9"
+  },
+  {
+    "file": "Supplementary_Data_S1_Enformer_tracks.xlsx",
+    "bytes": 41161,
+    "sha256": "50928512a53f62b6d287a469ba0bf5d6edf4a32117b947cb25b77b6439da2c3c"
+  },
+  {
+    "file": "Supplementary_Data_S2_Chromatin_contact.xlsx",
+    "bytes": 19442,
+    "sha256": "0fe693d1472e411008a03d05cdc028781398e5cf2f716f78369ac7787e6af781"
+  },
+  {
+    "file": "Supplementary_Data_S3_Clone_expression_qPCR.xlsx",
+    "bytes": 13548,
+    "sha256": "5032d3a21d7d2ea4bc88fec3b26ddc1bd80e066844c6bbf3c8e6d92481f16829"
+  },
+  {
+    "file": "Supplementary_Data_S4_Untreated_cell_growth.xlsx",
+    "bytes": 11965,
+    "sha256": "857d54ed929140045e5caf8cb49525db74386db465feb8e81f61cf325ffa961b"
+  },
+  {
+    "file": "Supplementary_Data_S5_Untreated_xenograft_growth.xlsx",
+    "bytes": 52702,
+    "sha256": "1f7583876ca1bb7c94e9059301c6b0abf9c038ebaefbd1e26e40189e9dc29cc2"
+  },
+  {
+    "file": "Supplementary_Data_S6_Knockdown_qPCR.xlsx",
+    "bytes": 12593,
+    "sha256": "cfb762e1487781f0264feec90f887c726a623ee3a6b2994148a48271a8088924"
+  },
+  {
+    "file": "Supplementary_Data_S7_Knockdown_cell_growth.xlsx",
+    "bytes": 20769,
+    "sha256": "e8984284d26ac647870c2049b0d48baf03a62a0606a8ee791a954d3caeaea9f1"
+  },
+  {
+    "file": "Supplementary_Data_S8_Alpelisib_cell_growth.xlsx",
+    "bytes": 22435,
+    "sha256": "093586bf0e33b7cd01fba105eab25e151fa6ce816d8f281116f356ba4088f4ae"
+  },
+  {
+    "file": "Supplementary_Data_S9_Copanlisib_cell_growth.xlsx",
+    "bytes": 15914,
+    "sha256": "20c276f7c4da38c81c304b43ea92dbee9a4d4fc74542f67ce4da23d382a1e981"
+  }
+]

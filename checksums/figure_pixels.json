@@ -1,0 +1,50 @@
+[
+  {
+    "file": "figure1/Figure1_final.png",
+    "pixel_sha256": "8a06978b04d4bccb901b4fef6dc99ca45ea2acb2a570c6631982fe180af5a2f0",
+    "width": 1950,
+    "height": 2460
+  },
+  {
+    "file": "figure2/fig2_expression_enformer.png",
+    "pixel_sha256": "a4106554b47de509d313284aeee0e7a8b85f4a27525b6320cd412c6865d18dd6",
+    "width": 1950,
+    "height": 2550
+  },
+  {
+    "file": "figure3/Figure3_CTCF_only.png",
+    "pixel_sha256": "250ef1e433fb2293197fd2c3e893dc2e616609b09e82c2f70f27efe8befa6576",
+    "width": 1950,
+    "height": 2550
+  },
+  {
+    "file": "figure4/Figure4_readable.png",
+    "pixel_sha256": "3e4d24d40641289d21ac7209e1a89b1a85272b6ad787eb9bcea81f05e4189d50",
+    "width": 1950,
+    "height": 2400
+  },
+  {
+    "file": "figure5/Figure5_readable.png",
+    "pixel_sha256": "0bfbf77d06aac6ebad22170a7f649528984dfe5b0a7b5bce50da47e221a558ca",
+    "width": 1950,
+    "height": 3150
+  },
+  {
+    "file": "figureS1/Supplementary_Figure_S1_readable.png",
+    "pixel_sha256": "44addce80dabbc76db427a015373abd2087708082db421d1af4b110070a3f94b",
+    "width": 1950,
+    "height": 2040
+  },
+  {
+    "file": "figureS2/Supplementary_Figure_S2_readable.png",
+    "pixel_sha256": "20dd9ba362e491b095b407c81aeda1e4b961cf6b85c6302a35264477ba489676",
+    "width": 1950,
+    "height": 1080
+  },
+  {
+    "file": "figureS3/Supplementary_Figure_S3_readable.png",
+    "pixel_sha256": "54295295317a97e0eb0ce63306565f6b65d55cd3ffd94144acd4be53de142e3d",
+    "width": 1950,
+    "height": 990
+  }
+]

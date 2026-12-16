@@ -1,0 +1,20 @@
+PIK3CA Noncommercial License — version 1.0
+
+1. Scope
+These terms apply to original project code, documentation and author-generated data included in this distribution, to the extent the applicable copyright holders can license them. Existing copyright notices remain in force. Third-party code, dependencies, data and artwork are excluded and retain their own licenses and terms. This license does not authorize access to or redistribution of controlled-access TCGA data, which are not included.
+
+2. Noncommercial permission
+Permission is granted, without charge, to use, copy, modify, reproduce, display and redistribute the covered materials for any noncommercial purpose, subject to these terms. Permission is not limited to academic or research use. Noncommercial use means use that is not primarily directed toward commercial advantage or monetary compensation. The nature of the use, rather than the user's institutional or nonprofit status alone, determines whether it is noncommercial.
+
+Copies and redistributions, including modified versions, must retain this license, existing copyright notices and attribution to the PIK3CA project authors. Modifications must be identified. No recipient may be granted commercial rights to the covered materials under this license.
+
+3. Commercial use
+Commercial use is not permitted under this license and requires separate written permission. Contact Prof. Tamir Tuller at tamirtul@post.tau.ac.il to discuss commercial use. Sending an inquiry does not itself grant permission.
+
+4. Other rights
+No patent or trademark rights are granted. This license does not imply endorsement by the authors, their institutions or collaborators. Rights outside its scope remain reserved. Nothing here restricts rights or exceptions provided by applicable law.
+
+5. Disclaimer
+The covered materials are provided as is, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and noninfringement. To the extent permitted by law, the copyright holders and contributors are not liable for claims, damages or other liability arising from use of the materials.
+
+This is a custom noncommercial license, not an OSI-approved open-source license.

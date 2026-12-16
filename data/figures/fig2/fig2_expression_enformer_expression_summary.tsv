@@ -1,0 +1,3 @@
+project	cohort_label	n_noncarrier	n_carrier	noncarrier_median	carrier_median	delta_median	q_one_sided
+TCGA_LUSC	LUSC	482	11	9.6141	10.5875	0.9733999999999998	0.0060499395006049
+TCGA_BRCA	BRCA	988	53	9.0387	9.3597	0.3209999999999997	0.0060499395006049

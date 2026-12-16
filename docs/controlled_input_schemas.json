@@ -1,0 +1,18 @@
+[
+  {
+    "path": "data/figures/fig2/fig2_expression_enformer_expression_data.tsv",
+    "columns": "Proj_name\txena_sample\tpik3ca_hiseqv2\tis_carrier\tcohort_label"
+  },
+  {
+    "path": "data/processed/tcga_comutation/patient_annotations.tsv.gz",
+    "columns": "cohort\tpatient\tsource_sample15\tsample_type\trna_aliquot\tmatched_dna_aliquots\texpression\tfocal_carrier\tn_distinct_pik3ca_events\tn_other_pik3ca_events\thas_other_coding\thas_other_splice\thas_other_noncoding\thas_canonical_hotspot\tcanonical_hotspots\tgroup\tin_restricted_comparison"
+  },
+  {
+    "path": "data/processed/tcga_comutation/specimen_matched_variants.tsv.gz",
+    "columns": "cohort\tpatient\tsource_sample15\tfocal_carrier\tevent\tchrom\tstart\tend\tref\talt\tis_focal\tclassifications\tcategories\tprotein_changes\tcanonical_hotspot\tdna_aliquots\tsource_rows\tpatient_source_sample15\tpatient_sample_type\tpatient_rna_aliquot\tpatient_matched_dna_aliquots\tpatient_expression\tpatient_focal_carrier\tpatient_n_distinct_pik3ca_events\tpatient_n_other_pik3ca_events\tpatient_has_other_coding\tpatient_has_other_splice\tpatient_has_other_noncoding\tpatient_has_canonical_hotspot\tpatient_canonical_hotspots\tpatient_group\tpatient_in_restricted_comparison"
+  },
+  {
+    "path": "data/processed/tcga_expression/specimen_audit.tsv.gz",
+    "columns": "cohort\tpatient\txena_sample15\tsource_sample15\tsample_type\texpression\tn_rna_aliquots\trna_aliquots\trna_source_ids\trna_sample_uuids\tsource_label_corrected\texpression_validation\texpression_absolute_difference\tdna_candidate_aliquots\tdna_quality_excluded\tsame_sample_vial_dna\tsame_portion_dna\trecorded_focal_call_in_candidate_dna\trecorded_focal_call_in_matched_dna\tmatched_focal_dna_aliquots\tfocal_call_recorded_in_some_but_not_all_matched_dna\tinclusion\texclusion_or_hold_reasons\trna_quality_categories\trna_quality_notice_ids\trna_quality_notes\trna_quality_notice_sources\tselected\tpriority\tn_eligible_specimens\ttop_priority_tie\tselected_rna_aliquot\tselection_reason\tsample15\tcarrier\tin_candidate_audit\tin_eligible_selection_audit\tin_analyzed_population"
+  }
+]

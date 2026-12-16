@@ -1,0 +1,16 @@
+{
+  "genome": {
+    "n_files": 25,
+    "sanitized_manifest": "grch38p14_chromosome_sha256.tsv",
+    "sanitized_manifest_sha256": "276d14d065865067106078de0e2486831f780f5d3a1e3099814ccae0e13baa65",
+    "original_cluster_manifest_sha256": "ddd150ab297f881bb3ce16c6e18529ddf6117a8203dcc596776b7f6350c1bf02"
+  },
+  "annotation": {
+    "n_files": 21504,
+    "sanitized_manifest": "ensembl107_annotation_json_sha256.tsv",
+    "sanitized_manifest_sha256": "882fb88bf8caa4803a1e156d972116375fce3b9606afa94fbfcbc6d0b5d48464",
+    "original_cluster_manifest_sha256": "2df63a581d054f1ad41776919310597305d63d08dccf806e42ae70f98473ca77",
+    "source_snapshot_n_files": 21506,
+    "manifest_scope": "Retained subset of the original source inventory; not exhaustive."
+  }
+}

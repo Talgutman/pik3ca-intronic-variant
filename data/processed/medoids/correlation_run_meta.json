@@ -1,0 +1,19 @@
+{
+  "base_mem": "/tamir2/tal_g/Projects/Enformer/Results/XGBoost/Clinvar/Enformer/memmaps",
+  "splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "rows_per_split": {
+    "train": 100962,
+    "val": 20874,
+    "test": 22070
+  },
+  "n_total": 143906,
+  "n_used": 143906,
+  "d": 5313,
+  "pearson": true,
+  "spearman": true,
+  "max_rows": null
+}

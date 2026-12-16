@@ -1,0 +1,11 @@
+study	group	clone	treatment	dose_mg_kg	route	inoculum_million	matrigel	inoculation_date	PG_D0_date	PG_D0_days_after_inoculation_by_date	first_dose_PG_day	n_at_baseline	last_measurement_day	time_note
+efficacy_Mut61	1	Mut61	Vehicle	0	p.o.	5	True	2023-08-25	2023-09-15	21	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_Mut61	2	Mut61	Alpelisib	20	p.o.	5	True	2023-08-25	2023-09-15	21	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_Mut61	3	Mut61	Alpelisib	50	p.o.	5	True	2023-08-25	2023-09-15	21	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_Mut61	4	Mut61	Copanlisib	3	i.p.	5	True	2023-08-25	2023-09-15	21	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_Mut61	5	Mut61	Copanlisib	10	i.p.	5	True	2023-08-25	2023-09-15	21	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_WT20	1	WT20	Vehicle	0	p.o.	5	True	2023-08-25	2023-10-20	56	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_WT20	2	WT20	Alpelisib	20	p.o.	5	True	2023-08-25	2023-10-20	56	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_WT20	3	WT20	Alpelisib	50	p.o.	5	True	2023-08-25	2023-10-20	56	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_WT20	4	WT20	Copanlisib	3	i.p.	5	True	2023-08-25	2023-10-20	56	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.
+efficacy_WT20	5	WT20	Copanlisib	10	i.p.	5	True	2023-08-25	2023-10-20	56	1	6	28	Later cohorts grouped D21 (Mut61) / D56 (WT20); first dose the next day.

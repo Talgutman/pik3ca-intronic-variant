@@ -1,0 +1,11 @@
+source	database	build	coordinate	queried_allele	exact_g_to_c_row	filter	AC	AN	AF	other_rows_at_position	notes	raw_file
+1000G_phase3_GRCh37_v5b	1000 Genomes Phase 3 legacy	GRCh37	3:178921312	G>C	yes	PASS	528	5008	0.105431	1	Legacy Phase 3 integrated callset; row has EX_TARGET in INFO.	raw/1000G_phase3_GRCh37_v5b.vcf_rows.txt
+1000G_phase3_GRCh38_ucsc	1000 Genomes Phase 3 GRCh38 liftover	GRCh38	3:179203524	G>C	no					0	UCSC-hosted GRCh38 biallelic Phase 3 lift/release.	raw/1000G_phase3_GRCh38_ucsc.vcf_rows.txt
+1000G_30x_GRCh38_20220422	1000 Genomes 30x high coverage	GRCh38	chr3:179203524	G>C	no					0	Modern 30x 1000G phased panel.	raw/1000G_30x_GRCh38_20220422.vcf_rows.txt
+gnomAD_v4_1_exomes_GRCh38	gnomAD v4.1 exomes	GRCh38	chr3:179203524	G>C	yes	AS_VQSR	1055	1419622	0.000743156	5	Current gnomAD exome sites VCF.	raw/gnomAD_v4_1_exomes_GRCh38.vcf_rows.txt
+gnomAD_v4_1_genomes_GRCh38	gnomAD v4.1 genomes	GRCh38	chr3:179203524	G>C	no					1	Current gnomAD genome sites VCF.	raw/gnomAD_v4_1_genomes_GRCh38.vcf_rows.txt
+gnomAD_v4_0_exomes_GRCh38	gnomAD v4.0 exomes	GRCh38	chr3:179203524	G>C	yes	AS_VQSR	1055	1419622	0.000743156	5	UCSC-hosted gnomAD v4.0 exome sites VCF.	raw/gnomAD_v4_0_exomes_GRCh38.vcf_rows.txt
+gnomAD_v3_1_2_genomes_GRCh38	gnomAD v3.1.2 genomes	GRCh38	chr3:179203524	G>C	no					1	gnomAD v3 genome sites VCF.	raw/gnomAD_v3_1_2_genomes_GRCh38.vcf_rows.txt
+gnomAD_v2_1_1_exomes_GRCh37	gnomAD v2.1.1 exomes	GRCh37	3:178921312	G>C	yes	RF	1938	216780	0.00893994	3	gnomAD v2.1.1 exome sites VCF.	raw/gnomAD_v2_1_1_exomes_GRCh37.vcf_rows.txt
+gnomAD_v2_1_1_genomes_GRCh37	gnomAD v2.1.1 genomes	GRCh37	3:178921312	G>C	yes	RF	3	31336	9.57365e-05	1	gnomAD v2.1.1 genome sites VCF.	raw/gnomAD_v2_1_1_genomes_GRCh37.vcf_rows.txt
+NCBI_ALFA_latest_GRCh38	NCBI ALFA latest release	GRCh38	NC_000003.12:179203524	G>C	yes_zero_count	.	0	17170	0	1	Direct ALFA frequency VCF row has ALT=A,C; combined sample column reports AC=0,0 and AN=17170.	raw/NCBI_ALFA_latest_GRCh38.vcf_rows.txt

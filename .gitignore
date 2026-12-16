@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/
+*.egg-info/
+
+# Controlled-derived records: never commit, even pseudonymized
+**/specimen_audit*
+**/patient_annotations*
+**/specimen_matched_variants*
+**/cooccurring_variant_summary*
+**/fig2_expression_enformer_expression_data*
+**/*token*
+*.maf
+*.maf.gz
+*.vcf
+*.vcf.gz
+
+# Journal supplements and separately released large computational input
+data/supplementary/*.xlsx
+data/processed/medoids/corr_spearman.npy
+*.part

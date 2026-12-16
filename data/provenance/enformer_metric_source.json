@@ -1,0 +1,67 @@
+{
+  "analysis": "Corrected strand-aware TSS; 1,000 unique null variants across all genes, including nonfocal PIK3CA; CPU with 8 threads",
+  "source_sha256": "badb78dce15d3dc2d23d58bdf86441930f62653c263691713ab782ad71f52585",
+  "reported_tests": [
+    {
+      "family_label": "CAGE",
+      "cohort": "all_tracks",
+      "focal_value": 0.0007745440816506,
+      "focal_n_tracks": 238,
+      "focal_n_positive": 208,
+      "focal_n_negative": 30,
+      "n_null": 1000,
+      "percentile_high": 0.931,
+      "empirical_p_high_plus1": 0.0699300699300699,
+      "rank_high": 70,
+      "null_median": -9.872019290924072e-07,
+      "null_q05": -0.0014762351551325,
+      "null_q95": 0.0009609755477868
+    },
+    {
+      "family_label": "CAGE",
+      "cohort": "cancer_tracks",
+      "focal_value": 0.0009329058229923,
+      "focal_n_tracks": 105,
+      "focal_n_positive": 97,
+      "focal_n_negative": 8,
+      "n_null": 1000,
+      "percentile_high": 0.942,
+      "empirical_p_high_plus1": 0.0589410589410589,
+      "rank_high": 59,
+      "null_median": -1.864900696091354e-06,
+      "null_q05": -0.0015478271525353,
+      "null_q95": 0.0010217221220955
+    },
+    {
+      "family_label": "Promoter histone",
+      "cohort": "all_tracks",
+      "focal_value": 0.0062192678451538,
+      "focal_n_tracks": 370,
+      "focal_n_positive": 277,
+      "focal_n_negative": 93,
+      "n_null": 1000,
+      "percentile_high": 0.87,
+      "empirical_p_high_plus1": 0.1308691308691308,
+      "rank_high": 131,
+      "null_median": -5.396152846515179e-05,
+      "null_q05": -0.0183251962065696,
+      "null_q95": 0.0156932938843965
+    },
+    {
+      "family_label": "Promoter histone",
+      "cohort": "cancer_tracks",
+      "focal_value": 0.0098300874233245,
+      "focal_n_tracks": 88,
+      "focal_n_positive": 72,
+      "focal_n_negative": 16,
+      "n_null": 1000,
+      "percentile_high": 0.932,
+      "empirical_p_high_plus1": 0.0689310689310689,
+      "rank_high": 69,
+      "null_median": -1.6752630472183228e-05,
+      "null_q05": -0.0151630476117134,
+      "null_q95": 0.0139132210984825
+    }
+  ],
+  "environment": "data/processed/enformer/fixed_inputs/tested_environment.json"
+}

@@ -1,0 +1,195 @@
+biological_context	experiment_count	focal_over_same_distance_mean	focal_percentile_vs_same_distance	broad_tissue	cancer_status	biosample_classification	experiment_accessions	file_accessions
+SK-N-MC	1	7.826086956521738	98.33333333333331	Brain / neural	Cancer-derived	cell line	ENCSR834DXR	ENCFF699FBS
+astrocyte of the cerebellum	1	4.580152671755726	99.16666666666669	Brain / neural	Non-cancer / not annotated as cancer	primary cell	ENCSR011GNI	ENCFF163YBP
+astrocyte of the spinal cord	1	0.0	60.0	Brain / neural	Non-cancer / not annotated as cancer	primary cell	ENCSR974LXZ	ENCFF815ZPR
+dorsolateral prefrontal cortex tissue female adult (87 years)	1	2.6794258373205744	99.16666666666669	Brain / neural	Non-cancer / not annotated as cancer	tissue	ENCSR538WAP	ENCFF442LFF
+dorsolateral prefrontal cortex tissue male adult (78 years)	1	1.8938307030129125	94.16666666666669	Brain / neural	Non-cancer / not annotated as cancer	tissue	ENCSR165UJN	ENCFF925QIF
+head of caudate nucleus tissue female adult (89 years)	1	1.807909604519774	95.0	Brain / neural	Non-cancer / not annotated as cancer	tissue	ENCSR874HTT	ENCFF711XSR
+motor neuron	9	0.995850622406639	70.0	Brain / neural	Non-cancer / not annotated as cancer	in vitro differentiated cells	ENCSR094EIC|ENCSR228TUX|ENCSR305RTT|ENCSR350NJV|ENCSR379CII|ENCSR444BAR|ENCSR550JLK|ENCSR794RDS|ENCSR866FWQ	ENCFF024XBC|ENCFF280JBR|ENCFF311CLH|ENCFF454CWO|ENCFF470ASD|ENCFF484OCO|ENCFF787ZVA|ENCFF848RWZ|ENCFF860TRU
+posterior cingulate gyrus tissue female adult (87 years)	1	1.0098176718092566	60.833333333333336	Brain / neural	Non-cancer / not annotated as cancer	tissue	ENCSR169JKC	ENCFF999SDE
+posterior cingulate gyrus tissue female adult (89 years)	1	2.142857142857143	96.66666666666669	Brain / neural	Non-cancer / not annotated as cancer	tissue	ENCSR968JCS	ENCFF661EVS
+sciatic nerve tissue female adult (41 years)	1	1.1009174311926606	68.33333333333333	Brain / neural	Non-cancer / not annotated as cancer	tissue	ENCSR119TFS	ENCFF602CHT
+MCF 10A	1	3.5403726708074537	99.16666666666669	Breast / mammary	Non-cancer / not annotated as cancer	cell line	ENCSR370TFL	ENCFF977XWK
+MCF-7	1	2.575516693163752	98.33333333333331	Breast / mammary	Cancer-derived	cell line	ENCSR660LPJ	ENCFF420JTA
+T47D	1	1.188118811881188	70.0	Breast / mammary	Cancer-derived	cell line	ENCSR549MGQ	ENCFF832RTC
+breast epithelium tissue female adult (53 years)	1	1.3114754098360657	78.33333333333333	Breast / mammary	Non-cancer / not annotated as cancer	tissue	ENCSR326YHP	ENCFF924WYB
+mammary epithelial cell	2	1.6003031790737534	78.75	Breast / mammary	Non-cancer / not annotated as cancer	primary cell	ENCSR380YQA|ENCSR711AVS	ENCFF541RAA|ENCFF943JRY
+mammary epithelial cell female	1	2.847457627118644	90.83333333333331	Breast / mammary	Non-cancer / not annotated as cancer	primary cell	ENCSR080ODG	ENCFF094MCD
+mammary epithelial cell female adult (19 years)	1	2.7522935779816513	96.66666666666669	Breast / mammary	Non-cancer / not annotated as cancer	primary cell	ENCSR707XVJ	ENCFF512PQA
+HUES64	1	1.3249211356466877	80.0	Embryonic	Non-cancer / not annotated as cancer	cell line	ENCSR282WPK	ENCFF190RGO
+ectodermal cell	1	1.28	80.0	Embryonic	Non-cancer / not annotated as cancer	in vitro differentiated cells	ENCSR393XVI	ENCFF357BFS
+endodermal cell	1	0.6976744186046512	50.0	Embryonic	Non-cancer / not annotated as cancer	in vitro differentiated cells	ENCSR233RDF	ENCFF988NQQ
+mesodermal cell	1	0.8135593220338982	56.666666666666664	Embryonic	Non-cancer / not annotated as cancer	in vitro differentiated cells	ENCSR754GTX	ENCFF427CCR
+Right ventricle myocardium inferior tissue male adult (60 years)	1	3.3014354066985647	98.33333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR921BHU	ENCFF842DUO
+Right ventricle myocardium superior tissue male adult (60 years)	1	1.7341040462427746	89.16666666666667	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR476RFQ	ENCFF273XBU
+cardiac septum tissue female adult (41 years)	1	1.8798955613577024	92.5	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR556QHB	ENCFF081PMO
+heart left ventricle tissue female adult (46 years)	1	3.102585487906589	99.16666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR529BKV	ENCFF193CQL
+heart left ventricle tissue female adult (59 years)	1	3.0837988826815645	99.16666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR498AFT	ENCFF546TZN
+heart left ventricle tissue male adult (40 years)	1	2.4896265560165975	99.16666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR210LEF	ENCFF341WOY
+heart left ventricle tissue male adult (43 years)	1	1.935483870967742	94.16666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR967VFA	ENCFF643NDM
+heart left ventricle tissue male adult (54 years)	1	2.8662420382165603	99.16666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR518LPK	ENCFF033WGK
+heart left ventricle tissue male adult (55 years)	1	2.1835443037974684	95.83333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR324EJR	ENCFF004YZQ
+heart left ventricle tissue male adult (61 years)	1	2.3225806451612905	95.0	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR942NSE	ENCFF251VFA
+heart left ventricle tissue male adult (66 years)	1	2.3017902813299234	96.66666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR998LLZ	ENCFF591MHA
+heart left ventricle tissue male adult (69 years)	1	1.9497784342688331	89.16666666666667	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR385MKW	ENCFF294GFP
+heart left ventricle tissue male adult (73 years)	1	1.9649122807017545	95.0	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR348KEP	ENCFF556RLR
+heart right ventricle tissue female adult (46 years)	1	2.5373134328358207	98.33333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR297CCU	ENCFF605CEN
+heart right ventricle tissue female adult (56 years)	1	1.4180206794682422	81.66666666666667	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR941KKW	ENCFF736ITL
+heart right ventricle tissue female adult (59 years)	1	1.2217194570135748	73.33333333333333	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR462CIE	ENCFF252ANV
+heart right ventricle tissue male adult (40 years)	1	3.165137614678899	97.5	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR591SNM	ENCFF782WVZ
+heart right ventricle tissue male adult (43 years)	1	1.7573221757322175	90.83333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR530DID	ENCFF965BPU
+heart right ventricle tissue male adult (55 years)	1	1.1605415860735009	70.0	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR908NSV	ENCFF663FRL
+heart right ventricle tissue male adult (61 years)	1	3.2390745501285347	98.33333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR812PIJ	ENCFF507WEW
+heart right ventricle tissue male adult (66 years)	1	1.2342857142857142	70.83333333333333	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR374OJL	ENCFF545GBW
+heart right ventricle tissue male adult (69 years)	1	1.744186046511628	89.16666666666667	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR315OOJ	ENCFF028RXH
+heart right ventricle tissue male adult (73 years)	1	1.4457831325301205	84.16666666666667	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR771MVF	ENCFF467OGP
+left cardiac atrium tissue female adult (59 years)	1	2.269503546099291	95.83333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR434MBR	ENCFF628LQQ
+left cardiac atrium tissue male adult (60 years)	1	2.0869565217391304	95.83333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR975NRV	ENCFF614IPZ
+left ventricle myocardium inferior tissue male adult (60 years)	1	1.9020172910662825	93.33333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR352EGR	ENCFF235LCO
+left ventricle myocardium superior tissue male adult (60 years)	1	0.9230769230769232	58.333333333333336	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR333BMU	ENCFF318JAP
+mesothelial cell of epicardium	1	0.0	59.166666666666664	Heart / vascular	Non-cancer / not annotated as cancer	in vitro differentiated cells	ENCSR944UTX	ENCFF525KEN
+right cardiac atrium tissue female adult (46 years)	1	2.8519195612431445	99.16666666666669	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR168PIR	ENCFF284OEA
+right cardiac atrium tissue female adult (59 years)	1	1.2	75.83333333333333	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR173VDQ	ENCFF081NPN
+right cardiac atrium tissue male adult (40 years)	1	2.18978102189781	93.33333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR994DPD	ENCFF459FRB
+right cardiac atrium tissue male adult (60 years)	1	3.016759776536313	98.33333333333331	Heart / vascular	Non-cancer / not annotated as cancer	tissue	ENCSR503LWK	ENCFF784WTB
+B cell male adult (22 years)	1	5.628318584070797	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR847RHU	ENCFF076LWH
+CD14-positive monocyte male adult (30 years)	1	2.763157894736842	100.0	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR236EYO	ENCFF185AYZ
+CD14-positive monocyte male adult (51 years)	1	2.458100558659218	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR444SKT	ENCFF684YCT
+CD4-positive, alpha-beta T cell male adult (20 years)	2	5.709797785737363	98.75	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR335JYP|ENCSR609PCM	ENCFF762HKR|ENCFF958DWQ
+CD4-positive, alpha-beta memory T cell male adult (43 years)	1	6.672550750220653	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR379TIE	ENCFF442IGJ
+CD8-positive, alpha-beta T cell male adult (21 years)	2	5.29367366543159	99.58333333333334	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR321BHC|ENCSR558BNW	ENCFF009ONH|ENCFF063KHP
+GM11840	1	2.5933756166314303	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR383TYH	ENCFF505GWB
+GM12878	74	2.299848055388561	96.66666666666669	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR005UEQ|ENCSR015UUA|ENCSR016TMB|ENCSR034JTD|ENCSR035EWC|ENCSR046XXF|ENCSR052PIZ|ENCSR056AFM|ENCSR071RZI|ENCSR087DYW|ENCSR091EQY|ENCSR099MHJ|ENCSR128KHA|ENCSR143KKT|ENCSR159DGN|ENCSR207NWF|ENCSR214UOB|ENCSR228WEF|ENCSR232HRQ|ENCSR242QRN|ENCSR252RDH|ENCSR262JVB|ENCSR286NST|ENCSR289OXM|ENCSR312GVF|ENCSR315SIN|ENCSR332BBE|ENCSR350BOO|ENCSR364FEY|ENCSR368YYF|ENCSR382RFU|ENCSR390EUC|ENCSR410MDC|ENCSR422FME|ENCSR423SYP|ENCSR459YFH|ENCSR473AIP|ENCSR532KZF|ENCSR563XDR|ENCSR565RFU|ENCSR569BUO|ENCSR586HVN|ENCSR616RFU|ENCSR649URB|ENCSR650VXO|ENCSR653JLK|ENCSR658QYX|ENCSR664TYD|ENCSR676XGF|ENCSR679JCT|ENCSR679YNF|ENCSR681CTQ|ENCSR742SAT|ENCSR766QFA|ENCSR769ILO|ENCSR777EJY|ENCSR781VZX|ENCSR795QGK|ENCSR820ASA|ENCSR822UMS|ENCSR834PNQ|ENCSR838ZWD|ENCSR888TPP|ENCSR908KAJ|ENCSR916MFV|ENCSR946AKI|ENCSR946UPU|ENCSR949NFX|ENCSR965OVH|ENCSR968KAY|ENCSR973HHW|ENCSR976LNK|ENCSR978JTT|ENCSR980PML	ENCFF022OBJ|ENCFF027WKY|ENCFF029RSB|ENCFF030WPD|ENCFF033YRS|ENCFF042VTL|ENCFF052KDV|ENCFF058KQL|ENCFF070CHZ|ENCFF077MRX|ENCFF084NKB|ENCFF085IQL|ENCFF085NPP|ENCFF086TDW|ENCFF105UHH|ENCFF109GHA|ENCFF115LHY|ENCFF143ORU|ENCFF164GDD|ENCFF165GKS|ENCFF165TMF|ENCFF172ODD|ENCFF184EJA|ENCFF184VEE|ENCFF184YCH|ENCFF191LSD|ENCFF193NEN|ENCFF201AVW|ENCFF216ZNY|ENCFF217GOG|ENCFF230TXW|ENCFF232EYU|ENCFF236YIP|ENCFF237LIY|ENCFF237QCN|ENCFF244AEJ|ENCFF247GXY|ENCFF256UOW|ENCFF260LBL|ENCFF272FGQ|ENCFF274NLQ|ENCFF289CVR|ENCFF299JQO|ENCFF299LPW|ENCFF305RWT|ENCFF318GOM|ENCFF321GIS|ENCFF331EMJ|ENCFF347MTI|ENCFF350JRY|ENCFF353GTP|ENCFF359EWB|ENCFF360ZIB|ENCFF361GJR|ENCFF366VBQ|ENCFF373TNZ|ENCFF382SVR|ENCFF385BUY|ENCFF394FBE|ENCFF398GYU|ENCFF416BUS|ENCFF421JTI|ENCFF421PYE|ENCFF422TVB|ENCFF423OPQ|ENCFF423RFC|ENCFF443LEY|ENCFF460DIB|ENCFF461EGK|ENCFF481EKR|ENCFF484NFB|ENCFF490OOH|ENCFF494XCV|ENCFF498KKY|ENCFF511RNL|ENCFF522ZQR|ENCFF533KKS|ENCFF538BSJ|ENCFF555ISR|ENCFF558FEK|ENCFF558LQG|ENCFF565NBK|ENCFF572JSF|ENCFF572YMO|ENCFF579QLL|ENCFF584JPO|ENCFF584ZRW|ENCFF594RDI|ENCFF598DQI|ENCFF607HDP|ENCFF616DPD|ENCFF617CFC|ENCFF619FPI|ENCFF627PRZ|ENCFF643ZYZ|ENCFF647OIP|ENCFF710ISX|ENCFF714RVS|ENCFF715XNM|ENCFF751JEA|ENCFF755OOJ|ENCFF763WQV|ENCFF781EYS|ENCFF794KOJ|ENCFF843IHF|ENCFF851JZD|ENCFF864TIH|ENCFF867RZI|ENCFF870GHF|ENCFF881AMN|ENCFF890HVS|ENCFF891GKM|ENCFF892VNF|ENCFF894CBU|ENCFF899LVL|ENCFF903FWS|ENCFF916CWC|ENCFF918XMW|ENCFF920EEP|ENCFF929BTJ|ENCFF938DVK|ENCFF945RPG|ENCFF948TWJ|ENCFF952GQL|ENCFF960HMK|ENCFF964TKU|ENCFF973VBX
+GM13976	1	1.8152866242038217	96.66666666666669	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR634FNY	ENCFF334XXU
+GM13977	1	1.3675213675213675	84.16666666666667	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR261EVH	ENCFF120DSV
+GM18505	2	3.8007962750522974	98.33333333333331	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR114HIJ|ENCSR490SUS	ENCFF095AFG|ENCFF131ACV|ENCFF314VTG|ENCFF855CNZ
+GM18951	1	0.8191126279863481	45.833333333333336	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR118FFR	ENCFF571ZQR
+GM19099	1	2.328264289459885	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR580VPJ	ENCFF569XAH
+GM20431	2	2.230065480889797	98.33333333333334	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR611YVH|ENCSR966QSW	ENCFF638ODW|ENCFF723EQV
+HAP-1	1	1.46503884572697	82.5	Hematopoietic	Cancer-derived	cell line	ENCSR390HMC	ENCFF898HRO
+HL-60/S4	5	0.9108159392789374	61.666666666666664	Hematopoietic	Cancer-derived	cell line	ENCSR017OSC|ENCSR624CWJ|ENCSR661EJQ|ENCSR683EDC|ENCSR772FAY	ENCFF129BHV|ENCFF143CXB|ENCFF408QLC|ENCFF684IFW|ENCFF991WCK
+Jurkat	2	0.6255521576622494	32.08333333333333	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR510GJG|ENCSR763IRD	ENCFF716LNI|ENCFF754PFX
+K562	9	1.5909090909090908	90.83333333333331	Hematopoietic	Cancer-derived	cell line	ENCSR009VWI|ENCSR137VDN|ENCSR178ENS|ENCSR408AJG|ENCSR479XDG|ENCSR492CZJ|ENCSR539AWO|ENCSR545YBD|ENCSR676BEP	ENCFF022CND|ENCFF097ZDY|ENCFF132UHQ|ENCFF159AZO|ENCFF202AWV|ENCFF208NIA|ENCFF229ZTX|ENCFF238GJM|ENCFF239UXR|ENCFF245NDC|ENCFF282AOQ|ENCFF291JZM|ENCFF309URH|ENCFF330NQO|ENCFF331CZI|ENCFF341IGL|ENCFF341LWV|ENCFF353ZTJ|ENCFF369KLE|ENCFF371FPU|ENCFF379LVN|ENCFF386UQQ|ENCFF411LXX|ENCFF411XVU|ENCFF412EYH|ENCFF420XNA|ENCFF431PVS|ENCFF463DTT|ENCFF481RBS|ENCFF507AFR|ENCFF511TNL|ENCFF512DBY|ENCFF544JDR|ENCFF562OSE|ENCFF565EAM|ENCFF569MPW|ENCFF595MDV|ENCFF596HZV|ENCFF598IGA|ENCFF611EBR|ENCFF616PUW|ENCFF621AIY|ENCFF667QBN|ENCFF675RYV|ENCFF684EXV|ENCFF694WIF|ENCFF695XLG|ENCFF710UKG|ENCFF714EVC|ENCFF717UDW|ENCFF720LUQ|ENCFF739ZKI|ENCFF740BHI|ENCFF777GXN|ENCFF797DPL|ENCFF815TFB|ENCFF822UUX|ENCFF839CIC|ENCFF845TVC|ENCFF865DPZ|ENCFF890SXY|ENCFF891MHD|ENCFF901MUE|ENCFF915MTI|ENCFF943XAA|ENCFF978NCW|ENCFF981JBM|ENCFF982GLX|ENCFF988WBF
+KBM-7	1	1.3207547169811322	77.5	Hematopoietic	Cancer-derived	cell line	ENCSR987EPR	ENCFF778OYA
+OCI-LY7	1	2.209250112258644	99.16666666666669	Hematopoietic	Cancer-derived	cell line	ENCSR088BOG	ENCFF480KLP
+Ramos	1	1.0579857578840286	61.666666666666664	Hematopoietic	Non-cancer / not annotated as cancer	cell line	ENCSR022TPX	ENCFF994CEG
+aorta tissue female adult (41 years)	1	2.9135053110773903	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR797MWY	ENCFF791UZC
+aorta tissue female adult (59 years)	1	1.8255578093306288	93.33333333333331	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR554SLA	ENCFF493YNC
+ascending aorta tissue female adult (53 years)	1	5.193868349864743	100.0	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR464RYO	ENCFF558DYU
+brain microvascular endothelial cell	1	2.474226804123711	88.33333333333333	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR507AHE	ENCFF068LTZ
+brain pericyte	1	3.1578947368421053	92.5	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR323QIP	ENCFF594KOM
+endometrial microvascular endothelial cells	1	2.2641509433962264	85.0	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR551IPY	ENCFF774FYI
+endothelial cell of hepatic sinusoid	1	1.93158953722334	82.5	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR982KWR	ENCFF861EKC
+endothelial cell of umbilical vein	1	3.025210084033614	92.5	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR008UIB	ENCFF935BCN
+endothelial cell of umbilical vein male newborn	1	2.7258647392875583	97.5	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR788FBI	ENCFF783KQI
+naive thymus-derived CD4-positive, alpha-beta T cell male adult (35 years)	1	3.704600484261501	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR215PTV	ENCFF520GFL
+naive thymus-derived CD4-positive, alpha-beta T cell male adult (43 years)	1	8.622366288492707	99.16666666666669	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR458VJJ	ENCFF044TCQ
+natural killer cell male adult (33 years)	1	4.703247480403135	100.0	Hematopoietic	Non-cancer / not annotated as cancer	primary cell	ENCSR971CJS	ENCFF197OWW
+posterior vena cava tissue female adult (47 years)	1	1.1145510835913313	70.83333333333333	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR500AJN	ENCFF673EOB
+posterior vena cava tissue female adult (59 years)	1	2.312138728323699	100.0	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR941AMF	ENCFF946RZW
+spleen tissue female adult (61 years)	1	1.4046822742474916	81.66666666666667	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR692QWS	ENCFF280EYD
+tibial artery tissue female adult (53 years)	1	1.4920071047957373	85.0	Hematopoietic	Non-cancer / not annotated as cancer	tissue	ENCSR601RFS	ENCFF746QHK
+Caco-2	1	1.7171717171717171	90.83333333333331	Intestine / colon	Cancer-derived	cell line	ENCSR820DYU	ENCFF234MDO
+DLD1	1	2.0	83.33333333333333	Intestine / colon	Cancer-derived	cell line	ENCSR213DHH	ENCFF530EAB
+HCT116	1	1.584158415841584	90.0	Intestine / colon	Cancer-derived	cell line	ENCSR477GZK	ENCFF573OPJ
+colonic mucosa tissue female adult (41 years)	1	1.2015018773466837	72.5	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR439ILZ	ENCFF355NFJ
+left colon tissue female adult (46 years)	1	1.2903225806451613	74.16666666666667	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR972FIP	ENCFF660JWA
+left colon tissue female adult (59 years)	1	1.7506631299734747	96.66666666666669	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR298UUL	ENCFF035BLF
+mucosa of descending colon tissue female adult (61 years)	1	1.3559322033898304	84.16666666666667	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR206OUF	ENCFF309UNV
+mucosa of descending colon tissue male adult (40 years)	1	1.4457831325301205	84.16666666666667	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR595UCM	ENCFF579CAR
+sigmoid colon tissue female adult (53 years)	1	1.7869415807560136	95.83333333333331	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR123ZFD	ENCFF897KRI
+transverse colon tissue female adult (51 years)	1	0.9331259720062208	55.833333333333336	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR424WMG	ENCFF446NXA
+transverse colon tissue female adult (53 years)	2	1.033636699053007	64.16666666666667	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR258OVY|ENCSR504OTV	ENCFF059WMS|ENCFF858ZGP
+transverse colon tissue male adult (37 years)	1	1.9822109275730624	95.0	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR295BDK	ENCFF654YIQ
+transverse colon tissue male adult (54 years)	1	2.9268292682926833	100.0	Intestine / colon	Non-cancer / not annotated as cancer	tissue	ENCSR079IDJ	ENCFF149IHN
+ACHN	1	2.142857142857143	93.33333333333331	Kidney	Cancer-derived	cell line	ENCSR343VKT	ENCFF528JJC
+Caki2	1	3.1578947368421053	95.83333333333331	Kidney	Cancer-derived	cell line	ENCSR401TBQ	ENCFF954SBX
+G401	1	1.2121212121212122	74.16666666666667	Kidney	Cancer-derived	cell line	ENCSR079VIJ	ENCFF247KEK
+kidney tissue female adult (47 years)	1	1.7142857142857142	86.66666666666667	Kidney	Non-cancer / not annotated as cancer	tissue	ENCSR044YKV	ENCFF417GBZ
+HepG2	4	2.642227555789496	97.91666666666666	Liver	Cancer-derived	cell line	ENCSR194SRI|ENCSR269QPG|ENCSR675PUL|ENCSR888DEJ	ENCFF019SXU|ENCFF073SGA|ENCFF104HSM|ENCFF129XCV|ENCFF138XHG|ENCFF177ZEU|ENCFF178JFG|ENCFF207CVP|ENCFF238SLU|ENCFF244AVN|ENCFF257OAE|ENCFF267AJB|ENCFF272YWW|ENCFF280GLS|ENCFF289GQR|ENCFF294NSJ|ENCFF302JKL|ENCFF306VTV|ENCFF332OKJ|ENCFF343PPN|ENCFF409NMM|ENCFF427LVK|ENCFF443CUG|ENCFF487GCO|ENCFF489RDO|ENCFF490MCL|ENCFF496HFE|ENCFF514QJU|ENCFF530FAN|ENCFF651LTZ|ENCFF700NYM|ENCFF700SUD|ENCFF706ADN|ENCFF741GTB|ENCFF805ALH|ENCFF807IRK|ENCFF815PSF|ENCFF843RBP|ENCFF878SHB|ENCFF897QMS|ENCFF901QZP|ENCFF935FMM|ENCFF987XWM
+right lobe of liver tissue female adult (41 years)	1	0.9230769230769232	64.16666666666667	Liver	Non-cancer / not annotated as cancer	tissue	ENCSR874EIH	ENCFF705YZH
+right lobe of liver tissue female adult (47 years)	1	0.6798866855524078	47.5	Liver	Non-cancer / not annotated as cancer	tissue	ENCSR753CKM	ENCFF952JZV
+A549	2	3.377045530446399	88.33333333333334	Lung	Cancer-derived	cell line	ENCSR444WCZ|ENCSR662QKG	ENCFF121YPY|ENCFF675SJE|ENCFF689CUX|ENCFF740KVX|ENCFF876LAW
+IMR-90	3	2.0338983050847457	83.33333333333333	Lung	Non-cancer / not annotated as cancer	cell line	ENCSR345VTI|ENCSR645ZPH|ENCSR852KQC	ENCFF188SSH|ENCFF281ILS|ENCFF636CEM
+NCI-H460	1	0.0	69.16666666666667	Lung	Cancer-derived	cell line	ENCSR489OCU	ENCFF676IVH
+PC-9	1	3.196125907990315	99.16666666666669	Lung	Cancer-derived	cell line	ENCSR859DRK	ENCFF181ROW
+left lung tissue female child (16 years)	1	1.351351351351351	78.33333333333333	Lung	Non-cancer / not annotated as cancer	tissue	ENCSR892BZA	ENCFF094KKX
+left lung tissue male adult (40 years)	1	1.4906832298136647	84.16666666666667	Lung	Non-cancer / not annotated as cancer	tissue	ENCSR305GRJ	ENCFF237UKR
+lower lobe of left lung tissue female adult (59 years)	1	2.7988338192419824	99.16666666666669	Lung	Non-cancer / not annotated as cancer	tissue	ENCSR446NJD	ENCFF395INO
+lower lobe of left lung tissue male adult (60 years)	1	3.673469387755102	99.16666666666669	Lung	Non-cancer / not annotated as cancer	tissue	ENCSR068FXF	ENCFF649OHR
+lower lobe of right lung tissue male adult (60 years)	1	1.818181818181818	92.5	Lung	Non-cancer / not annotated as cancer	tissue	ENCSR749PID	ENCFF896OFN
+upper lobe of right lung tissue male adult (60 years)	1	2.983425414364641	99.16666666666669	Lung	Non-cancer / not annotated as cancer	tissue	ENCSR673UZF	ENCFF304HMS
+A673	1	2.276585122316525	98.33333333333331	Musculoskeletal	Cancer-derived	cell line	ENCSR455KLX	ENCFF129LMU
+esophagus muscularis mucosa tissue female adult (53 years)	1	1.7610062893081762	88.33333333333333	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR274FJN	ENCFF458VBB
+gastrocnemius medialis tissue female adult (51 years)	1	1.1721611721611722	70.0	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR974ADY	ENCFF341WLY
+gastrocnemius medialis tissue female adult (53 years)	2	2.287212787212787	91.25	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR089CCK|ENCSR136MVS	ENCFF132CYS|ENCFF629SXU
+gastrocnemius medialis tissue male adult (37 years)	1	1.1332633788037776	71.66666666666667	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR125MJP	ENCFF616IMR
+gastrocnemius medialis tissue male adult (54 years)	1	0.7441860465116279	45.833333333333336	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR479USL	ENCFF833NVV
+psoas muscle tissue female adult (41 years)	1	2.4664879356568368	98.33333333333331	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR173QPK	ENCFF625VNK
+psoas muscle tissue female adult (61 years)	1	1.8789144050104385	94.16666666666669	Musculoskeletal	Non-cancer / not annotated as cancer	tissue	ENCSR538PNC	ENCFF136XCV
+Calu3	1	2.7412587412587412	100.0	Other / unassigned	Cancer-derived	cell line	ENCSR118AQZ	ENCFF127TPS
+GM07037	2	3.654549509366637	98.75	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR258PGW|ENCSR981EME	ENCFF165KMO|ENCFF545JHT|ENCFF770RLO|ENCFF773WGN
+GM07051	2	1.7455679904922254	87.5	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR367QDJ|ENCSR545MYY	ENCFF364TEX|ENCFF391RTQ|ENCFF707CTN|ENCFF728NWW
+GM09982	2	2.3716554868066457	98.33333333333334	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR710FPD|ENCSR774QSJ	ENCFF118NCT|ENCFF215LZT|ENCFF355YAQ|ENCFF769YFS|ENCFF850QPD|ENCFF911JIE|ENCFF973YDL
+GM10207	2	2.3275491316988703	98.33333333333334	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR390GAD|ENCSR467PQF	ENCFF066XCQ|ENCFF108ASZ|ENCFF127YZN|ENCFF250LYU|ENCFF380VEY|ENCFF473MFR|ENCFF771QKM|ENCFF847VXS|ENCFF882STN
+GM11168	1	1.3714285714285714	79.16666666666667	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR196MPD	ENCFF658KTB
+GM11520	2	2.9481474194173374	98.33333333333331	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR633CDW|ENCSR951ZDO	ENCFF150NWU|ENCFF251YUA|ENCFF463NWW|ENCFF495CJN|ENCFF566ZUF|ENCFF661XZK|ENCFF754VLQ|ENCFF911XGP
+GM11920	1	2.4475247524752475	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR246LIA	ENCFF322BZE
+GM11993	2	2.4623359452674327	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR353POA|ENCSR788IEU	ENCFF147VKN|ENCFF306YEI|ENCFF527LGP|ENCFF544MBJ
+GM12154	2	2.5768813348004223	97.5	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR400UGI|ENCSR408ARW	ENCFF247JYF|ENCFF878AWY|ENCFF981MEN
+GM12282	1	2.734946539110861	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR912WBQ	ENCFF609GSL
+GM12286	3	2.251082251082251	97.5	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR418RRB|ENCSR644SAZ|ENCSR982UZD	ENCFF201WNI|ENCFF322XQU|ENCFF341FZD|ENCFF854XBP|ENCFF933KCH|ENCFF988MDU
+GM12889	2	2.950153617558061	98.75	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR571MZA|ENCSR929JDF	ENCFF174YUB|ENCFF521ITV|ENCFF521XMZ|ENCFF810OID
+GM12890	2	2.1075937530706885	95.41666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR040WNL|ENCSR929ENK	ENCFF216TJY|ENCFF496VEP|ENCFF568PGW|ENCFF826SEG
+GM13321	2	2.964237449065178	98.75	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR133DZP|ENCSR564XYK	ENCFF112RAT|ENCFF182KSA|ENCFF290TNU|ENCFF324ZPB|ENCFF703RSS|ENCFF740YBY|ENCFF759UGG|ENCFF933NLT
+GM15232	2	3.196328471058513	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR057LUQ|ENCSR281ZRT	ENCFF121EAR|ENCFF217BIY|ENCFF387APF|ENCFF469GTI|ENCFF478PQF|ENCFF589XLS|ENCFF924RSA
+GM16810	1	3.946037099494098	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR755ZPT	ENCFF405LGW
+GM18486	1	2.4675324675324672	97.5	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR505RRZ	ENCFF884XUE
+GM18498	2	3.04261420665824	97.91666666666666	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR656RHI|ENCSR744UWY	ENCFF003XXO|ENCFF474KPY|ENCFF613RNX|ENCFF884UFO|ENCFF944MCR
+GM18508	2	2.915294517059922	96.66666666666666	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR789EJE|ENCSR998ZTF	ENCFF045TDG|ENCFF177KYO|ENCFF463ANJ|ENCFF721BIV
+GM18510	1	2.109067017082786	98.33333333333331	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR641FFX	ENCFF636WQY
+GM18519	1	2.0042342978122796	96.66666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR718TYZ	ENCFF206ULF
+GM18861	2	2.435408537020982	95.0	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR113PGI|ENCSR600TSE	ENCFF373JOK|ENCFF667VHT|ENCFF984GBT
+GM18907	2	2.267941852218339	97.08333333333331	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR755HKI|ENCSR792FMD	ENCFF223LRP|ENCFF445DKU|ENCFF710TDK|ENCFF741PPB
+GM19114	2	3.393745020322129	98.75	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR343XQE|ENCSR570VXD	ENCFF248TGX|ENCFF331UKW|ENCFF476LAA|ENCFF671YVM
+GM19138	2	2.9602597472294523	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR276YOC|ENCSR876JVY	ENCFF005PJB|ENCFF130HTI|ENCFF401EIN|ENCFF855KUS
+GM19141	2	2.6733169107495733	95.41666666666666	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR263SFA|ENCSR868TIT	ENCFF468MKQ|ENCFF495UVG|ENCFF813AKR|ENCFF821NKA
+GM19147	3	2.396576319543509	95.0	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR043RTZ|ENCSR673BZG|ENCSR779ZDK	ENCFF134SSR|ENCFF397JPE|ENCFF576IMR|ENCFF646QHY|ENCFF743JWD|ENCFF879OMG
+GM19200	2	2.403265246088507	96.25	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR242GML|ENCSR352PNV	ENCFF157BMB|ENCFF208GCQ|ENCFF858QVE
+GM19204	2	2.4165103189493435	94.16666666666666	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR014IST|ENCSR625XTE	ENCFF103QOR|ENCFF247DPR|ENCFF341MFW
+GM19225	1	2.032416681843016	96.66666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR037QDZ	ENCFF843VGO
+GM19238	2	2.582724410384364	96.25	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR476GRD|ENCSR553IKL	ENCFF113TSM|ENCFF189TMY|ENCFF403MVZ|ENCFF510DGI|ENCFF512ITR|ENCFF722BQH|ENCFF744TMJ|ENCFF958TTN
+GM19239	2	2.470867501078981	97.08333333333334	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR270AMR|ENCSR663FVW	ENCFF124VRH|ENCFF234GZL|ENCFF374VXO|ENCFF499QGG|ENCFF559MNI|ENCFF737YXF|ENCFF791QGU|ENCFF796CXM
+GM19257	2	2.947454844006568	98.33333333333331	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR547ZBX|ENCSR817TQB	ENCFF092CQZ|ENCFF230OII|ENCFF535YVJ
+GM20506	1	1.8636056718433491	94.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR438HRY	ENCFF886ZLC
+GM20530	2	3.956271054926228	98.75	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR094VIT|ENCSR755FVJ	ENCFF010YRY|ENCFF133KAB|ENCFF533NXR|ENCFF858UIS
+GM20787	2	3.3496392471373833	98.33333333333334	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR235RGW|ENCSR703OGV	ENCFF202LQV|ENCFF246RNS|ENCFF354DKK|ENCFF403OSV
+GM23943	2	3.395705952631949	98.75	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR525OAV|ENCSR568UWI	ENCFF029OIB|ENCFF045VLD|ENCFF576LRV|ENCFF675TLL|ENCFF685OFA|ENCFF805MVF|ENCFF842HPW|ENCFF950FIN
+adrenal gland tissue female adult (41 years)	1	1.9534883720930232	95.0	Other / unassigned	Non-cancer / not annotated as cancer	tissue	ENCSR898ANZ	ENCFF499BVX
+adrenal gland tissue male adult (54 years)	1	1.16991643454039	71.66666666666667	Other / unassigned	Non-cancer / not annotated as cancer	tissue	ENCSR832NED	ENCFF333WCK
+chondrocyte	1	3.653276955602537	99.16666666666669	Other / unassigned	Non-cancer / not annotated as cancer	in vitro differentiated cells	ENCSR317GNS	ENCFF783BEB
+esophagus squamous epithelium tissue female adult (53 years)	1	0.9036144578313252	52.5	Other / unassigned	Non-cancer / not annotated as cancer	tissue	ENCSR015CVF	ENCFF224HKR
+hTERT RPE-1	1	1.518987341772152	88.33333333333333	Other / unassigned	Non-cancer / not annotated as cancer	cell line	ENCSR846DUS	ENCFF876OWE
+stomach tissue female adult (53 years)	1	1.7940199335548173	93.33333333333331	Other / unassigned	Non-cancer / not annotated as cancer	tissue	ENCSR569OBN	ENCFF883XXW
+thyroid gland tissue female adult (53 years)	1	1.0135135135135134	66.66666666666667	Other / unassigned	Non-cancer / not annotated as cancer	tissue	ENCSR043XTM	ENCFF839VMS
+Panc1	2	1.1559585981674156	57.5	Pancreas	Cancer-derived	cell line	ENCSR440CTR|ENCSR584RBV	ENCFF168OXT|ENCFF522YLZ
+body of pancreas tissue female adult (53 years)	1	1.121495327102804	66.66666666666667	Pancreas	Non-cancer / not annotated as cancer	tissue	ENCSR121ALS	ENCFF140ROU
+pancreas tissue female adult (59 years)	1	1.6	86.66666666666667	Pancreas	Non-cancer / not annotated as cancer	tissue	ENCSR387RQD	ENCFF705MKK
+pancreas tissue female adult (61 years)	1	1.8666666666666667	94.16666666666669	Pancreas	Non-cancer / not annotated as cancer	tissue	ENCSR408HOG	ENCFF653HCO
+pancreas tissue female child (16 years)	1	0.8480565371024735	50.0	Pancreas	Non-cancer / not annotated as cancer	tissue	ENCSR502GIO	ENCFF586MQY
+LNCaP clone FGC	1	0.0	72.5	Reproductive	Cancer-derived	cell line	ENCSR346DCU	ENCFF678ZLX
+PC-3	1	2.2144112478031635	95.83333333333331	Reproductive	Cancer-derived	cell line	ENCSR038TZA	ENCFF322IBI
+ovary tissue female adult (41 years)	1	2.3715415019762847	96.66666666666669	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR160XGG	ENCFF156GGD
+ovary tissue female adult (53 years)	1	1.1428571428571428	72.5	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR181LJD	ENCFF019YVI
+ovary tissue female adult (59 years)	1	0.9118541033434652	60.833333333333336	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR782YIX	ENCFF700CYI
+ovary tissue female adult (61 years)	1	1.2339331619537277	77.5	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR872ZCP	ENCFF496GEU
+placenta tissue female embryo	1	0.9983361064891846	63.333333333333336	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR395DZW	ENCFF490GGL
+prostate gland tissue male adult (54 years)	1	1.9672131147540983	94.16666666666669	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR557QRO	ENCFF515ZBF
+testis tissue male adult (54 years)	1	0.5911330049261084	39.166666666666664	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR870SXX	ENCFF982GKV
+uterus tissue female adult (53 years)	1	0.3785488958990536	31.666666666666668	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR008CUR	ENCFF983KVN
+vagina tissue female adult (53 years)	1	2.282608695652174	96.66666666666669	Reproductive	Non-cancer / not annotated as cancer	tissue	ENCSR886JAM	ENCFF176LIZ
+GM23248	1	1.093833780160858	66.66666666666667	Skin	Non-cancer / not annotated as cancer	cell line	ENCSR220MNC	ENCFF965PEE
+RPMI7951	1	4.485981308411215	99.16666666666669	Skin	Cancer-derived	cell line	ENCSR862OGI	ENCFF628LSG
+SK-MEL-5	1	1.3186813186813189	82.5	Skin	Cancer-derived	cell line	ENCSR312KHQ	ENCFF557CTN
+keratinocyte female	2	1.4444531067279955	79.58333333333333	Skin	Non-cancer / not annotated as cancer	primary cell	ENCSR869CSI|ENCSR912RAV	ENCFF148AQB|ENCFF542IFE
+lower leg skin tissue female adult (53 years)	1	1.2834224598930482	74.16666666666667	Skin	Non-cancer / not annotated as cancer	tissue	ENCSR720WEB	ENCFF720ZBN

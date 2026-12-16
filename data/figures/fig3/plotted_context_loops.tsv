@@ -1,0 +1,15 @@
+chr1	chr2	dataset	end1	end2	experiment_accession	extra	file_accession	label	loop_type	start1	start2	target_anchor_category	target_anchor_id	target_anchor_label
+chr3	chr3	A549	179164506	179206201	ENCSR911ZMB	5	ENCFF790WGN	A549 CTCF ChIA-PET loops	target_only_overlap	179163969	179205547	mutation_centered	mutation_pm5kb	Mutation +/-5 kb
+chr3	chr3	A549	179192151	179207093	ENCSR911ZMB	3	ENCFF790WGN	A549 CTCF ChIA-PET loops	target_only_overlap	179191233	179206116	mutation_centered	mutation_pm5kb	Mutation +/-5 kb
+chr3	chr3	MCF-7	179179062	179207124	ENCSR200VHL	3	ENCFF633JWS	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179178010	179206132	mutation_centered	mutation_pm5kb	Mutation +/-5 kb
+chr3	chr3	MCF-7	179191338	179205766	ENCSR200VHL	5	ENCFF633JWS	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179189886	179203667	mutation_centered	mutation_pm1kb	Mutation +/-1 kb
+chr3	chr3	MCF-7	179192776	179206888	ENCSR200VHL	4	ENCFF633JWS	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179190971	179205883	mutation_centered	mutation_pm5kb	Mutation +/-5 kb
+chr3	chr3	MCF-7	179192734	179204457	ENCSR200VHL	3	ENCFF633JWS	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179191353	179203674	mutation_centered	mutation_pm1kb	Mutation +/-1 kb
+chr3	chr3	MCF-7	179194887	179204448	ENCSR200VHL	3	ENCFF633JWS	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179193789	179203719	mutation_centered	mutation_pm1kb	Mutation +/-1 kb
+chr3	chr3	MCF-7	179155076	179197753	ENCSR200VHL	3	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179153438	179196701	mutation_centered	mutation_pm10kb	Mutation +/-10 kb
+chr3	chr3	MCF-7	179162388	179204206	ENCSR200VHL	3	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179161422	179203475	mutation_centered	mutation_pm1kb	Mutation +/-1 kb
+chr3	chr3	MCF-7	179167083	179207077	ENCSR200VHL	3	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179165892	179205762	mutation_centered	mutation_pm5kb	Mutation +/-5 kb
+chr3	chr3	MCF-7	179181999	179195902	ENCSR200VHL	3	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179180999	179194975	mutation_centered	mutation_pm10kb	Mutation +/-10 kb
+chr3	chr3	MCF-7	179185345	179196100	ENCSR200VHL	6	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179183592	179193809	mutation_centered	mutation_pm10kb	Mutation +/-10 kb
+chr3	chr3	MCF-7	179187033	179196102	ENCSR200VHL	5	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179185368	179194219	mutation_centered	mutation_pm10kb	Mutation +/-10 kb
+chr3	chr3	MCF-7	179192301	179204435	ENCSR200VHL	3	ENCFF099WJR	MCF-7 CTCF ChIA-PET loops	target_only_overlap	179191235	179203591	mutation_centered	mutation_pm1kb	Mutation +/-1 kb

@@ -1,0 +1,3 @@
+condition	n_qpcr_technical_replicates	mean	sem	source_file
+Control siRNA	3	12.99672196067457	0.9218018832512237	source_archive/outputs/single_variant_runs/pik3ca_tcga_20260421/wetlab_review_20260601/OncoDecipher/Lab/Lab Experiments/EXP104_Trifecta sirna_13.2_PIK3CA_Transfection_Mut 61 cells_CTG_WB_RNA/Cynthia/EXP104_110324 -  Quantification Summary_Results_Cynthia.xlsx
+PIK3CA DsiRNA	3	4.212685624798405	0.1607961508031766	source_archive/outputs/single_variant_runs/pik3ca_tcga_20260421/wetlab_review_20260601/OncoDecipher/Lab/Lab Experiments/EXP104_Trifecta sirna_13.2_PIK3CA_Transfection_Mut 61 cells_CTG_WB_RNA/Cynthia/EXP104_110324 -  Quantification Summary_Results_Cynthia.xlsx

@@ -1,0 +1,3 @@
+cohort	n_selected	n_focal_carriers	n_focal_only	n_focal_and_other	fraction_focal_with_other	n_focal_with_other_coding	n_focal_with_other_splice	n_focal_with_other_noncoding	n_focal_with_canonical_hotspot	n_other_only	n_none_recorded
+BRCA	1041	53	26	27	0.5094339622641509	19	0	15	12	449	539
+LUSC	493	11	9	2	0.18181818181818182	0	0	2	0	144	338

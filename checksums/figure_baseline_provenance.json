@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-15",
+  "kind": "Approved annotation and display corrections; numeric checks are independent of these pixel baselines.",
+  "verification": "scripts/reproduce.py --all --strict-pixels",
+  "figure2": "Retained protected-input A/B with label correction; C/D redrawn from unchanged aggregate distributions. Full protected-input reproduction not run.",
+  "final_revision": {
+    "date": "2026-12-16",
+    "change": "Figure1 only: remove figure-wide gene italicization to restore original bold headings.",
+    "verification": "Figure1 regenerated and visually reviewed. Other seven figure baselines and scientific inputs unchanged."
+  }
+}

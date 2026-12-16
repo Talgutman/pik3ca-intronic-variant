@@ -1,0 +1,7 @@
+# Package versions used for the verified 15 December 2026 public reproduction.
+numpy==2.5.4
+pandas==2.2.3
+scipy==1.18.1
+matplotlib==3.11.2
+Pillow==13.0.0
+openpyxl==3.1.5

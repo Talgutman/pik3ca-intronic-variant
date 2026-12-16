@@ -1,0 +1,239 @@
+track_index,description,track_type,track_name,track_name_std,tissue,Cancer,Fetus,analysis_category,analysis_category_source,analysis_category_original
+4678,"CAGE:adipose tissue, adult, pool1",CAGE,"adipose tissue, adult, pool1","adipose tissue, adult, pool1",adipose,False,False,all_cage_medoids,canonical_tissue,adipose
+5143,"CAGE:mature adipocyte,",CAGE,"mature adipocyte,","mature adipocyte,",adipose,False,False,all_cage_medoids,canonical_tissue,adipose
+5140,"CAGE:CD133+ stem cells - adult bone marrow derived, pool1",CAGE,"CD133+ stem cells - adult bone marrow derived, pool1","cd133+ stem cells - adult bone marrow derived, pool1",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5137,"CAGE:CD133+ stem cells - cord blood derived, pool1",CAGE,"CD133+ stem cells - cord blood derived, pool1","cd133+ stem cells - cord blood derived, pool1",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5257,"CAGE:CD34 cells differentiated to erythrocyte lineage, biol_",CAGE,"CD34 cells differentiated to erythrocyte lineage, biol_","cd34 cells differentiated to erythrocyte lineage, biol_",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5090,"CAGE:CD34+ Progenitors,",CAGE,"CD34+ Progenitors,","cd34+ progenitors,",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+4805,"CAGE:Whole blood (ribopure), , donation1",CAGE,"Whole blood (ribopure), , donation1","whole blood (ribopure), , donation1",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5250,CAGE:acute myeloid leukemia (FAB M4) cell line:FKH-1,CAGE,acute myeloid leukemia (FAB M4) cell line:FKH-1,acute myeloid leukemia (fab m4) cell line:fkh-1,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5190,CAGE:acute myeloid leukemia (FAB M4eo) cell line:EoL-3,CAGE,acute myeloid leukemia (FAB M4eo) cell line:EoL-3,acute myeloid leukemia (fab m4eo) cell line:eol-3,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5183,CAGE:acute myeloid leukemia (FAB M5) cell line:NOMO-1,CAGE,acute myeloid leukemia (FAB M5) cell line:NOMO-1,acute myeloid leukemia (fab m5) cell line:nomo-1,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5193,CAGE:acute myeloid leukemia (FAB M6) cell line:F-36E,CAGE,acute myeloid leukemia (FAB M6) cell line:F-36E,acute myeloid leukemia (fab m6) cell line:f-36e,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5182,CAGE:acute myeloid leukemia (FAB M7) cell line:M-MOK,CAGE,acute myeloid leukemia (FAB M7) cell line:M-MOK,acute myeloid leukemia (fab m7) cell line:m-mok,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5046,CAGE:acute myeloid leukemia (FAB M7) cell line:MKPL-1,CAGE,acute myeloid leukemia (FAB M7) cell line:MKPL-1,acute myeloid leukemia (fab m7) cell line:mkpl-1,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5011,CAGE:biphenotypic B myelomonocytic leukemia cell line:MV-4-11,CAGE,biphenotypic B myelomonocytic leukemia cell line:MV-4-11,biphenotypic b myelomonocytic leukemia cell line:mv-4-11,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+4950,"CAGE:blood, adult, pool1",CAGE,"blood, adult, pool1","blood, adult, pool1",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5059,CAGE:bone marrow stromal cell line:StromaNKtert,CAGE,bone marrow stromal cell line:StromaNKtert,bone marrow stromal cell line:stromanktert,blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5166,"CAGE:bone marrow, adult",CAGE,"bone marrow, adult","bone marrow, adult",blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5045,CAGE:chronic myeloblastic leukemia (CML) cell line:KCL-22,CAGE,chronic myeloblastic leukemia (CML) cell line:KCL-22,chronic myeloblastic leukemia (cml) cell line:kcl-22,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5027,CAGE:chronic myelogenous leukemia (CML) cell line:MEG-A2,CAGE,chronic myelogenous leukemia (CML) cell line:MEG-A2,chronic myelogenous leukemia (cml) cell line:meg-a2,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+4791,CAGE:cord blood derived cell line:COBL-a 24h infection(-C),CAGE,cord blood derived cell line:COBL-a 24h infection(-C),cord blood derived cell line:cobl-a 24h infection(-c),blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+4788,CAGE:cord blood derived cell line:COBL-a untreated,CAGE,cord blood derived cell line:COBL-a untreated,cord blood derived cell line:cobl-a untreated,blood/bone marrow,False,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5087,CAGE:mesodermal tumor cell line:HIRS-BM,CAGE,mesodermal tumor cell line:HIRS-BM,mesodermal tumor cell line:hirs-bm,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+4836,CAGE:myeloma cell line:PCM6,CAGE,myeloma cell line:PCM6,myeloma cell line:pcm6,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+4932,CAGE:squamous cell carcinoma cell line:T3M-5,CAGE,squamous cell carcinoma cell line:T3M-5,squamous cell carcinoma cell line:t3m-5,blood/bone marrow,True,False,all_cage_medoids,canonical_tissue,blood/bone marrow
+5003,CAGE:Ewing's sarcoma cell line:Hs 863.T,CAGE,Ewing's sarcoma cell line:Hs 863.T,ewing's sarcoma cell line:hs 863.t,bone,True,False,all_cage_medoids,canonical_tissue,bone
+5000,CAGE:chondrosarcoma cell line:SW 1353,CAGE,chondrosarcoma cell line:SW 1353,chondrosarcoma cell line:sw 1353,bone,True,False,all_cage_medoids,canonical_tissue,bone
+4721,CAGE:extraskeletal myxoid chondrosarcoma cell line:H-EMC-SS,CAGE,extraskeletal myxoid chondrosarcoma cell line:H-EMC-SS,extraskeletal myxoid chondrosarcoma cell line:h-emc-ss,bone,True,False,all_cage_medoids,canonical_tissue,bone
+4855,CAGE:osteosarcoma cell line:143B/TK^(-)neo^(R),CAGE,osteosarcoma cell line:143B/TK^(-)neo^(R),osteosarcoma cell line:143b/tk^(-)neo^(r),bone,True,False,all_cage_medoids,canonical_tissue,bone
+4866,CAGE:osteosarcoma cell line:HS-Os-1,CAGE,osteosarcoma cell line:HS-Os-1,osteosarcoma cell line:hs-os-1,bone,True,False,all_cage_medoids,canonical_tissue,bone
+4798,"CAGE:Neural stem cells,",CAGE,"Neural stem cells,","neural stem cells,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5112,"CAGE:Neurons,",CAGE,"Neurons,","neurons,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+4735,CAGE:astrocytoma cell line:TM-31,CAGE,astrocytoma cell line:TM-31,astrocytoma cell line:tm-31,brain,True,False,all_cage_medoids,canonical_tissue,brain
+4980,"CAGE:brain, adult,",CAGE,"brain, adult,","brain, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5106,"CAGE:cerebellum, adult,",CAGE,"cerebellum, adult,","cerebellum, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+4979,"CAGE:cerebellum, adult, pool1",CAGE,"cerebellum, adult, pool1","cerebellum, adult, pool1",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5222,"CAGE:cerebrospinal fluid,",CAGE,"cerebrospinal fluid,","cerebrospinal fluid,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5151,"CAGE:diencephalon, adult",CAGE,"diencephalon, adult","diencephalon, adult",brain,False,False,all_cage_medoids,canonical_tissue,brain
+4724,CAGE:glioma cell line:GI-1,CAGE,glioma cell line:GI-1,glioma cell line:gi-1,brain,True,False,all_cage_medoids,canonical_tissue,brain
+5102,"CAGE:globus pallidus, adult,",CAGE,"globus pallidus, adult,","globus pallidus, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5096,"CAGE:hippocampus, adult,",CAGE,"hippocampus, adult,","hippocampus, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5261,"CAGE:medial frontal gyrus - adult,",CAGE,"medial frontal gyrus - adult,","medial frontal gyrus - adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5288,"CAGE:medulla oblongata, newborn,",CAGE,"medulla oblongata, newborn,","medulla oblongata, newborn,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5154,CAGE:medulloblastoma cell line:D283 Med,CAGE,medulloblastoma cell line:D283 Med,medulloblastoma cell line:d283 med,brain,True,False,all_cage_medoids,canonical_tissue,brain
+4853,CAGE:neuroblastoma cell line:CHP-134,CAGE,neuroblastoma cell line:CHP-134,neuroblastoma cell line:chp-134,brain,True,False,all_cage_medoids,canonical_tissue,brain
+4936,CAGE:neuroectodermal tumor cell line:FU-RPNT-1,CAGE,neuroectodermal tumor cell line:FU-RPNT-1,neuroectodermal tumor cell line:fu-rpnt-1,brain,True,False,all_cage_medoids,canonical_tissue,brain
+4944,CAGE:neuroectodermal tumor cell line:FU-RPNT-2,CAGE,neuroectodermal tumor cell line:FU-RPNT-2,neuroectodermal tumor cell line:fu-rpnt-2,brain,True,True,all_cage_medoids,canonical_tissue,brain
+5028,CAGE:neuroectodermal tumor cell line:TASK1,CAGE,neuroectodermal tumor cell line:TASK1,neuroectodermal tumor cell line:task1,brain,True,False,all_cage_medoids,canonical_tissue,brain
+4969,"CAGE:occipital lobe, fetal,",CAGE,"occipital lobe, fetal,","occipital lobe, fetal,",brain,False,True,all_cage_medoids,canonical_tissue,brain
+5092,"CAGE:pineal gland, adult,",CAGE,"pineal gland, adult,","pineal gland, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5107,"CAGE:putamen, adult,",CAGE,"putamen, adult,","putamen, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5091,"CAGE:spinal cord, adult,",CAGE,"spinal cord, adult,","spinal cord, adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5268,"CAGE:substantia nigra - adult,",CAGE,"substantia nigra - adult,","substantia nigra - adult,",brain,False,False,all_cage_medoids,canonical_tissue,brain
+5010,CAGE:acantholytic squamous carcinoma cell line:HCC1806,CAGE,acantholytic squamous carcinoma cell line:HCC1806,acantholytic squamous carcinoma cell line:hcc1806,breast,True,False,all_cage_medoids,canonical_tissue,breast
+5064,CAGE:breast carcinoma cell line:MCF7,CAGE,breast carcinoma cell line:MCF7,breast carcinoma cell line:mcf7,breast,True,False,all_cage_medoids,canonical_tissue,breast
+4729,CAGE:breast carcinoma cell line:MDA-MB-453,CAGE,breast carcinoma cell line:MDA-MB-453,breast carcinoma cell line:mda-mb-453,breast,True,False,all_cage_medoids,canonical_tissue,breast
+4976,"CAGE:breast, adult,",CAGE,"breast, adult,","breast, adult,",breast,False,False,all_cage_medoids,canonical_tissue,breast
+4904,"CAGE:Chondrocyte - re diff,",CAGE,"Chondrocyte - re diff,","chondrocyte - re diff,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4887,"CAGE:Corneal Epithelial Cells,",CAGE,"Corneal Epithelial Cells,","corneal epithelial cells,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4778,"CAGE:Fibroblast - Aortic Adventitial,",CAGE,"Fibroblast - Aortic Adventitial,","fibroblast - aortic adventitial,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4889,"CAGE:Fibroblast - Conjunctival,",CAGE,"Fibroblast - Conjunctival,","fibroblast - conjunctival,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4755,"CAGE:Fibroblast - Gingival,  (GFH2)",CAGE,"Fibroblast - Gingival,  (GFH2)","fibroblast - gingival,  (gfh2)",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+5294,"CAGE:Fibroblast - Gingival,  (aggressive periodontitis)",CAGE,"Fibroblast - Gingival,  (aggressive periodontitis)","fibroblast - gingival,  (aggressive periodontitis)",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4892,"CAGE:Fibroblast - Villous Mesenchymal,",CAGE,"Fibroblast - Villous Mesenchymal,","fibroblast - villous mesenchymal,",connective tissues,False,True,all_cage_medoids,canonical_tissue,connective tissues
+4899,"CAGE:Fibroblast - skin normal,",CAGE,"Fibroblast - skin normal,","fibroblast - skin normal,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+5136,"CAGE:Mallassez-derived cells,  (MZH3)",CAGE,"Mallassez-derived cells,  (MZH3)","mallassez-derived cells,  (mzh3)",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4753,"CAGE:Mesenchymal Stem Cells - Vertebral,",CAGE,"Mesenchymal Stem Cells - Vertebral,","mesenchymal stem cells - vertebral,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4752,"CAGE:Mesenchymal stem cells - hepatic,",CAGE,"Mesenchymal stem cells - hepatic,","mesenchymal stem cells - hepatic,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+5221,"CAGE:achilles tendon,",CAGE,"achilles tendon,","achilles tendon,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4826,CAGE:epithelioid sarcoma cell line:HS-ES-1,CAGE,epithelioid sarcoma cell line:HS-ES-1,epithelioid sarcoma cell line:hs-es-1,connective tissues,True,False,all_cage_medoids,canonical_tissue,connective tissues
+5308,CAGE:epithelioid sarcoma cell line:HS-ES-2R,CAGE,epithelioid sarcoma cell line:HS-ES-2R,epithelioid sarcoma cell line:hs-es-2r,connective tissues,True,False,all_cage_medoids,canonical_tissue,connective tissues
+5023,CAGE:fibrosarcoma cell line:HT-1080,CAGE,fibrosarcoma cell line:HT-1080,fibrosarcoma cell line:ht-1080,connective tissues,True,False,all_cage_medoids,canonical_tissue,connective tissues
+5248,"CAGE:immature langerhans cells,",CAGE,"immature langerhans cells,","immature langerhans cells,",connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4919,CAGE:leiomyoma cell line:15242A,CAGE,leiomyoma cell line:15242A,leiomyoma cell line:15242a,connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+5088,CAGE:leiomyosarcoma cell line:Hs 5.T,CAGE,leiomyosarcoma cell line:Hs 5.T,leiomyosarcoma cell line:hs 5.t,connective tissues,True,False,all_cage_medoids,canonical_tissue,connective tissues
+5160,CAGE:merkel cell carcinoma cell line:MKL-1,CAGE,merkel cell carcinoma cell line:MKL-1,merkel cell carcinoma cell line:mkl-1,connective tissues,True,False,all_cage_medoids,canonical_tissue,connective tissues
+4917,CAGE:mesenchymal stem cell line:Hu5/E18,CAGE,mesenchymal stem cell line:Hu5/E18,mesenchymal stem cell line:hu5/e18,connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+5196,CAGE:mesothelioma cell line:NCI-H2052,CAGE,mesothelioma cell line:NCI-H2052,mesothelioma cell line:nci-h2052,connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4924,CAGE:myxofibrosarcoma cell line:MFH-ino,CAGE,myxofibrosarcoma cell line:MFH-ino,myxofibrosarcoma cell line:mfh-ino,connective tissues,True,False,all_cage_medoids,canonical_tissue,connective tissues
+5048,CAGE:teratocarcinoma cell line:PA-1,CAGE,teratocarcinoma cell line:PA-1,teratocarcinoma cell line:pa-1,connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4996,CAGE:tridermal teratoma cell line:HGRT,CAGE,tridermal teratoma cell line:HGRT,tridermal teratoma cell line:hgrt,connective tissues,False,False,all_cage_medoids,canonical_tissue,connective tissues
+4977,"CAGE:adrenal gland, adult, pool1",CAGE,"adrenal gland, adult, pool1","adrenal gland, adult, pool1",endocrine,False,False,all_cage_medoids,canonical_tissue,endocrine
+5093,"CAGE:pituitary gland, adult,",CAGE,"pituitary gland, adult,","pituitary gland, adult,",endocrine,False,False,all_cage_medoids,canonical_tissue,endocrine
+4696,"CAGE:thyroid, adult, pool1",CAGE,"thyroid, adult, pool1","thyroid, adult, pool1",endocrine,False,False,all_cage_medoids,canonical_tissue,endocrine
+4957,"CAGE:thyroid, fetal,",CAGE,"thyroid, fetal,","thyroid, fetal,",endocrine,False,True,all_cage_medoids,canonical_tissue,endocrine
+5225,"CAGE:eye - muscle superior,",CAGE,"eye - muscle superior,","eye - muscle superior,",eye,False,False,all_cage_medoids,canonical_tissue,eye
+5224,"CAGE:eye - vitreous humor,",CAGE,"eye - vitreous humor,","eye - vitreous humor,",eye,False,False,all_cage_medoids,canonical_tissue,eye
+5230,"CAGE:optic nerve,",CAGE,"optic nerve,","optic nerve,",eye,False,False,all_cage_medoids,canonical_tissue,eye
+4698,"CAGE:retina, adult, pool1",CAGE,"retina, adult, pool1","retina, adult, pool1",eye,False,False,all_cage_medoids,canonical_tissue,eye
+4844,CAGE:retinoblastoma cell line:Y79,CAGE,retinoblastoma cell line:Y79,retinoblastoma cell line:y79,eye,True,False,all_cage_medoids,canonical_tissue,eye
+5053,"CAGE:Gingival epithelial cells,  (GEA14)",CAGE,"Gingival epithelial cells,  (GEA14)","gingival epithelial cells,  (gea14)",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5247,"CAGE:Hep-2 cells mock treated, biol_",CAGE,"Hep-2 cells mock treated, biol_","hep-2 cells mock treated, biol_",gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4779,"CAGE:Intestinal epithelial cells (polarized),",CAGE,"Intestinal epithelial cells (polarized),","intestinal epithelial cells (polarized),",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5041,CAGE:adenocarcinoma cell line:IM95m,CAGE,adenocarcinoma cell line:IM95m,adenocarcinoma cell line:im95m,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5047,CAGE:anaplastic squamous cell carcinoma cell line:RPMI 2650,CAGE,anaplastic squamous cell carcinoma cell line:RPMI 2650,anaplastic squamous cell carcinoma cell line:rpmi 2650,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4730,CAGE:colon carcinoma cell line:COLO-320,CAGE,colon carcinoma cell line:COLO-320,colon carcinoma cell line:colo-320,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4682,"CAGE:colon, adult, pool1",CAGE,"colon, adult, pool1","colon, adult, pool1",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4966,"CAGE:colon, fetal,",CAGE,"colon, fetal,","colon, fetal,",gastrointestinal tract,False,True,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4862,CAGE:gastric cancer cell line:AZ521,CAGE,gastric cancer cell line:AZ521,gastric cancer cell line:az521,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5310,CAGE:gastric cancer cell line:GSS,CAGE,gastric cancer cell line:GSS,gastric cancer cell line:gss,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4725,CAGE:maxillary sinus tumor cell line:HSQ-89,CAGE,maxillary sinus tumor cell line:HSQ-89,maxillary sinus tumor cell line:hsq-89,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5146,"CAGE:nasal epithelial cells,",CAGE,"nasal epithelial cells,","nasal epithelial cells,",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5170,"CAGE:parotid gland, adult",CAGE,"parotid gland, adult","parotid gland, adult",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4833,CAGE:rectal cancer cell line:TT1TKB,CAGE,rectal cancer cell line:TT1TKB,rectal cancer cell line:tt1tkb,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5159,"CAGE:salivary acinar cells,",CAGE,"salivary acinar cells,","salivary acinar cells,",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4911,"CAGE:salivary gland, adult, pool1",CAGE,"salivary gland, adult, pool1","salivary gland, adult, pool1",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4745,CAGE:signet ring carcinoma cell line:Kato III,CAGE,signet ring carcinoma cell line:Kato III,signet ring carcinoma cell line:kato iii,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4929,CAGE:small cell gastrointestinal carcinoma cell line:ECC10,CAGE,small cell gastrointestinal carcinoma cell line:ECC10,small cell gastrointestinal carcinoma cell line:ecc10,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4928,CAGE:small-cell gastrointestinal carcinoma cell line:ECC4,CAGE,small-cell gastrointestinal carcinoma cell line:ECC4,small-cell gastrointestinal carcinoma cell line:ecc4,gastrointestinal tract,True,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+4959,"CAGE:stomach, fetal,",CAGE,"stomach, fetal,","stomach, fetal,",gastrointestinal tract,False,True,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5233,"CAGE:tongue epidermis (fungiform papillae),",CAGE,"tongue epidermis (fungiform papillae),","tongue epidermis (fungiform papillae),",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5174,"CAGE:tongue, adult",CAGE,"tongue, adult","tongue, adult",gastrointestinal tract,False,False,all_cage_medoids,canonical_tissue,gastrointestinal tract
+5178,"CAGE:heart - tricuspid valve, adult",CAGE,"heart - tricuspid valve, adult","heart - tricuspid valve, adult",heart,False,False,all_cage_medoids,canonical_tissue,heart
+4714,"CAGE:heart, fetal, pool1",CAGE,"heart, fetal, pool1","heart, fetal, pool1",heart,False,True,all_cage_medoids,canonical_tissue,heart
+4974,"CAGE:left ventricle, adult,",CAGE,"left ventricle, adult,","left ventricle, adult,",heart,False,False,all_cage_medoids,canonical_tissue,heart
+5114,"CAGE:Hepatocyte,",CAGE,"Hepatocyte,","hepatocyte,",hepatobiliary,False,False,all_cage_medoids,canonical_tissue,hepatobiliary
+4842,CAGE:bile duct carcinoma cell line:TFK-1,CAGE,bile duct carcinoma cell line:TFK-1,bile duct carcinoma cell line:tfk-1,hepatobiliary,True,False,all_cage_medoids,canonical_tissue,hepatobiliary
+4859,CAGE:cholangiocellular carcinoma cell line:HuH-28,CAGE,cholangiocellular carcinoma cell line:HuH-28,cholangiocellular carcinoma cell line:huh-28,hepatobiliary,True,False,all_cage_medoids,canonical_tissue,hepatobiliary
+4935,CAGE:hepatoblastoma cell line:HuH-6,CAGE,hepatoblastoma cell line:HuH-6,hepatoblastoma cell line:huh-6,hepatobiliary,True,False,all_cage_medoids,canonical_tissue,hepatobiliary
+5109,"CAGE:hepatocellular carcinoma cell line: HepG2 ENCODE, biol_",CAGE,"hepatocellular carcinoma cell line: HepG2 ENCODE, biol_","hepatocellular carcinoma cell line: hepg2 encode, biol_",hepatobiliary,True,False,all_cage_medoids,canonical_tissue,hepatobiliary
+4982,"CAGE:liver, fetal, pool1",CAGE,"liver, fetal, pool1","liver, fetal, pool1",hepatobiliary,False,True,all_cage_medoids,canonical_tissue,hepatobiliary
+5031,CAGE:somatostatinoma cell line:QGP-1,CAGE,somatostatinoma cell line:QGP-1,somatostatinoma cell line:qgp-1,hepatobiliary,True,False,all_cage_medoids,canonical_tissue,hepatobiliary
+5042,CAGE:tubular adenocarcinoma cell line:SUIT-2,CAGE,tubular adenocarcinoma cell line:SUIT-2,tubular adenocarcinoma cell line:suit-2,hepatobiliary,True,False,all_cage_medoids,canonical_tissue,hepatobiliary
+5110,"CAGE:B lymphoblastoid cell line: GM12878 ENCODE, biol_",CAGE,"B lymphoblastoid cell line: GM12878 ENCODE, biol_","b lymphoblastoid cell line: gm12878 encode, biol_",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5138,"CAGE:Basophils,",CAGE,"Basophils,","basophils,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4732,CAGE:Burkitt's lymphoma cell line:DAUDI,CAGE,Burkitt's lymphoma cell line:DAUDI,burkitt's lymphoma cell line:daudi,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4758,"CAGE:CD14+ Monocytes,",CAGE,"CD14+ Monocytes,","cd14+ monocytes,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5242,"CAGE:CD14+ monocytes - treated with Cryptococcus,",CAGE,"CD14+ monocytes - treated with Cryptococcus,","cd14+ monocytes - treated with cryptococcus,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5239,"CAGE:CD14+ monocytes - treated with Group A streptococci,",CAGE,"CD14+ monocytes - treated with Group A streptococci,","cd14+ monocytes - treated with group a streptococci,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5215,"CAGE:CD14+CD16+ Monocytes,",CAGE,"CD14+CD16+ Monocytes,","cd14+cd16+ monocytes,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5081,"CAGE:CD19+ B Cells (pluriselect), , donation2",CAGE,"CD19+ B Cells (pluriselect), , donation2","cd19+ b cells (pluriselect), , donation2",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5117,"CAGE:CD19+ B Cells,",CAGE,"CD19+ B Cells,","cd19+ b cells,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5216,"CAGE:CD4+CD25-CD45RA- memory conventional T cells expanded,",CAGE,"CD4+CD25-CD45RA- memory conventional T cells expanded,","cd4+cd25-cd45ra- memory conventional t cells expanded,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5219,"CAGE:CD4+CD25-CD45RA- memory conventional T cells,",CAGE,"CD4+CD25-CD45RA- memory conventional T cells,","cd4+cd25-cd45ra- memory conventional t cells,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5082,"CAGE:CD8+ T Cells (pluriselect), , donation1",CAGE,"CD8+ T Cells (pluriselect), , donation1","cd8+ t cells (pluriselect), , donation1",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4760,"CAGE:CD8+ T Cells,",CAGE,"CD8+ T Cells,","cd8+ t cells,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4762,"CAGE:Dendritic Cells - plasmacytoid,",CAGE,"Dendritic Cells - plasmacytoid,","dendritic cells - plasmacytoid,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5139,"CAGE:Eosinophils,",CAGE,"Eosinophils,","eosinophils,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4766,"CAGE:Macrophage - monocyte derived,",CAGE,"Macrophage - monocyte derived,","macrophage - monocyte derived,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4803,"CAGE:Mast cell - stimulated,",CAGE,"Mast cell - stimulated,","mast cell - stimulated,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5276,"CAGE:Mast cell, expanded,",CAGE,"Mast cell, expanded,","mast cell, expanded,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5029,CAGE:NK T cell leukemia cell line:KHYG-1,CAGE,NK T cell leukemia cell line:KHYG-1,nk t cell leukemia cell line:khyg-1,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4767,"CAGE:Neutrophils,",CAGE,"Neutrophils,","neutrophils,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4829,CAGE:acute lymphoblastic leukemia (B-ALL) cell line:BALL-1,CAGE,acute lymphoblastic leukemia (B-ALL) cell line:BALL-1,acute lymphoblastic leukemia (b-all) cell line:ball-1,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4717,CAGE:acute myeloid leukemia (FAB M5) cell line:THP-1 (revived),CAGE,acute myeloid leukemia (FAB M5) cell line:THP-1 (revived),acute myeloid leukemia (fab m5) cell line:thp-1 (revived),immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4731,CAGE:adult T-cell leukemia cell line:ATN-1,CAGE,adult T-cell leukemia cell line:ATN-1,adult t-cell leukemia cell line:atn-1,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4737,CAGE:b cell line:RPMI1788,CAGE,b cell line:RPMI1788,b cell line:rpmi1788,immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4913,CAGE:chronic lymphocytic leukemia (T-CLL) cell line:SKW-3,CAGE,chronic lymphocytic leukemia (T-CLL) cell line:SKW-3,chronic lymphocytic leukemia (t-cll) cell line:skw-3,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4828,CAGE:chronic myelogenous leukemia cell line:K562,CAGE,chronic myelogenous leukemia cell line:K562,chronic myelogenous leukemia cell line:k562,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4743,CAGE:giant cell carcinoma cell line:Lu99B,CAGE,giant cell carcinoma cell line:Lu99B,giant cell carcinoma cell line:lu99b,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5133,"CAGE:granulocyte macrophage progenitor,",CAGE,"granulocyte macrophage progenitor,","granulocyte macrophage progenitor,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5135,"CAGE:neutrophil PMN,",CAGE,"neutrophil PMN,","neutrophil pmn,",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4740,CAGE:non T non B acute lymphoblastic leukemia (ALL) cell line:P30/OHK,CAGE,non T non B acute lymphoblastic leukemia (ALL) cell line:P30/OHK,non t non b acute lymphoblastic leukemia (all) cell line:p30/ohk,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5156,CAGE:plasma cell leukemia cell line:ARH-77,CAGE,plasma cell leukemia cell line:ARH-77,plasma cell leukemia cell line:arh-77,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4693,"CAGE:spleen, adult, pool1",CAGE,"spleen, adult, pool1","spleen, adult, pool1",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5299,CAGE:thymic carcinoma cell line:Ty-82,CAGE,thymic carcinoma cell line:Ty-82,thymic carcinoma cell line:ty-82,immune/lymphoid,True,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+4695,"CAGE:thymus, adult, pool1",CAGE,"thymus, adult, pool1","thymus, adult, pool1",immune/lymphoid,False,False,all_cage_medoids,canonical_tissue,immune/lymphoid
+5076,"CAGE:Preadipocyte - perirenal,",CAGE,"Preadipocyte - perirenal,","preadipocyte - perirenal,",kidney,False,False,all_cage_medoids,canonical_tissue,kidney
+4883,"CAGE:Renal Epithelial Cells,",CAGE,"Renal Epithelial Cells,","renal epithelial cells,",kidney,False,False,all_cage_medoids,canonical_tissue,kidney
+4881,"CAGE:Renal Proximal Tubular Epithelial Cell,",CAGE,"Renal Proximal Tubular Epithelial Cell,","renal proximal tubular epithelial cell,",kidney,False,False,all_cage_medoids,canonical_tissue,kidney
+4923,CAGE:Wilms' tumor cell line:HFWT,CAGE,Wilms' tumor cell line:HFWT,wilms' tumor cell line:hfwt,kidney,True,False,all_cage_medoids,canonical_tissue,kidney
+4789,CAGE:embryonic kidney cell line: HEK293/SLAM untreated,CAGE,embryonic kidney cell line: HEK293/SLAM untreated,embryonic kidney cell line: hek293/slam untreated,kidney,False,True,all_cage_medoids,canonical_tissue,kidney
+4685,"CAGE:kidney, adult, pool1",CAGE,"kidney, adult, pool1","kidney, adult, pool1",kidney,False,False,all_cage_medoids,canonical_tissue,kidney
+4835,CAGE:renal cell carcinoma cell line:TUHR10TKB,CAGE,renal cell carcinoma cell line:TUHR10TKB,renal cell carcinoma cell line:tuhr10tkb,kidney,True,False,all_cage_medoids,canonical_tissue,kidney
+4880,"CAGE:Smooth Muscle Cells - Tracheal,",CAGE,"Smooth Muscle Cells - Tracheal,","smooth muscle cells - tracheal,",lung,False,False,all_cage_medoids,canonical_tissue,lung
+5301,"CAGE:Smooth muscle cells - airway, asthmatic,",CAGE,"Smooth muscle cells - airway, asthmatic,","smooth muscle cells - airway, asthmatic,",lung,False,False,all_cage_medoids,canonical_tissue,lung
+5298,CAGE:bronchioalveolar carcinoma cell line:NCI-H650,CAGE,bronchioalveolar carcinoma cell line:NCI-H650,bronchioalveolar carcinoma cell line:nci-h650,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5001,CAGE:carcinoid cell line:NCI-H1770,CAGE,carcinoid cell line:NCI-H1770,carcinoid cell line:nci-h1770,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5311,CAGE:carcinoid cell line:NCI-H727,CAGE,carcinoid cell line:NCI-H727,carcinoid cell line:nci-h727,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5155,CAGE:large cell lung carcinoma cell line:NCI-H460,CAGE,large cell lung carcinoma cell line:NCI-H460,large cell lung carcinoma cell line:nci-h460,lung,True,False,all_cage_medoids,canonical_tissue,lung
+4719,CAGE:lung adenocarcinoma cell line:PC-14,CAGE,lung adenocarcinoma cell line:PC-14,lung adenocarcinoma cell line:pc-14,lung,True,False,all_cage_medoids,canonical_tissue,lung
+4912,"CAGE:lung, fetal,",CAGE,"lung, fetal,","lung, fetal,",lung,False,True,all_cage_medoids,canonical_tissue,lung
+4971,"CAGE:lung, right lower lobe, adult,",CAGE,"lung, right lower lobe, adult,","lung, right lower lobe, adult,",lung,False,False,all_cage_medoids,canonical_tissue,lung
+4840,CAGE:mesothelioma cell line:ACC-MESO-1,CAGE,mesothelioma cell line:ACC-MESO-1,mesothelioma cell line:acc-meso-1,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5198,"CAGE:mesothelioma cell line:Mero-14, tech_",CAGE,"mesothelioma cell line:Mero-14, tech_","mesothelioma cell line:mero-14, tech_",lung,True,False,all_cage_medoids,canonical_tissue,lung
+5206,CAGE:mesothelioma cell line:No36,CAGE,mesothelioma cell line:No36,mesothelioma cell line:no36,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5089,CAGE:non-small cell lung cancer cell line:NCI-H1385,CAGE,non-small cell lung cancer cell line:NCI-H1385,non-small cell lung cancer cell line:nci-h1385,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5157,CAGE:small cell lung carcinoma cell line:DMS 144,CAGE,small cell lung carcinoma cell line:DMS 144,small cell lung carcinoma cell line:dms 144,lung,True,False,all_cage_medoids,canonical_tissue,lung
+4850,CAGE:squamous cell lung carcinoma cell line:EBC-1,CAGE,squamous cell lung carcinoma cell line:EBC-1,squamous cell lung carcinoma cell line:ebc-1,lung,True,False,all_cage_medoids,canonical_tissue,lung
+5309,CAGE:squamous cell lung carcinoma cell line:RERF-LC-AI,CAGE,squamous cell lung carcinoma cell line:RERF-LC-AI,squamous cell lung carcinoma cell line:rerf-lc-ai,lung,True,False,all_cage_medoids,canonical_tissue,lung
+4697,"CAGE:trachea, adult, pool1",CAGE,"trachea, adult, pool1","trachea, adult, pool1",lung,False,False,all_cage_medoids,canonical_tissue,lung
+4955,"CAGE:trachea, fetal,",CAGE,"trachea, fetal,","trachea, fetal,",lung,False,True,all_cage_medoids,canonical_tissue,lung
+5167,"CAGE:ductus deferens, adult",CAGE,"ductus deferens, adult","ductus deferens, adult",male reproductive,False,False,all_cage_medoids,canonical_tissue,male reproductive
+5171,"CAGE:penis, adult",CAGE,"penis, adult","penis, adult",male reproductive,False,False,all_cage_medoids,canonical_tissue,male reproductive
+4838,CAGE:prostate cancer cell line:DU145,CAGE,prostate cancer cell line:DU145,prostate cancer cell line:du145,male reproductive,True,False,all_cage_medoids,canonical_tissue,male reproductive
+4824,CAGE:prostate cancer cell line:PC-3,CAGE,prostate cancer cell line:PC-3,prostate cancer cell line:pc-3,male reproductive,True,False,all_cage_medoids,canonical_tissue,male reproductive
+5036,CAGE:testicular germ cell embryonal carcinoma cell line:ITO-II,CAGE,testicular germ cell embryonal carcinoma cell line:ITO-II,testicular germ cell embryonal carcinoma cell line:ito-ii,male reproductive,True,True,all_cage_medoids,canonical_tissue,male reproductive
+4694,"CAGE:testis, adult, pool1",CAGE,"testis, adult, pool1","testis, adult, pool1",male reproductive,False,False,all_cage_medoids,canonical_tissue,male reproductive
+4774,"CAGE:Skeletal Muscle Satellite Cells,",CAGE,"Skeletal Muscle Satellite Cells,","skeletal muscle satellite cells,",muscle,False,False,all_cage_medoids,canonical_tissue,muscle
+5013,CAGE:leiomyoblastoma cell line:G-402,CAGE,leiomyoblastoma cell line:G-402,leiomyoblastoma cell line:g-402,muscle,True,False,all_cage_medoids,canonical_tissue,muscle
+5037,CAGE:rhabdomyosarcoma cell line:KYM-1,CAGE,rhabdomyosarcoma cell line:KYM-1,rhabdomyosarcoma cell line:kym-1,muscle,True,False,all_cage_medoids,canonical_tissue,muscle
+4846,CAGE:rhabdomyosarcoma cell line:RMS-YM,CAGE,rhabdomyosarcoma cell line:RMS-YM,rhabdomyosarcoma cell line:rms-ym,muscle,True,False,all_cage_medoids,canonical_tissue,muscle
+4691,"CAGE:skeletal muscle, adult, pool1",CAGE,"skeletal muscle, adult, pool1","skeletal muscle, adult, pool1",muscle,False,False,all_cage_medoids,canonical_tissue,muscle
+4963,"CAGE:skeletal muscle, fetal,",CAGE,"skeletal muscle, fetal,","skeletal muscle, fetal,",muscle,False,True,all_cage_medoids,canonical_tissue,muscle
+4945,"CAGE:smooth muscle, adult, pool1",CAGE,"smooth muscle, adult, pool1","smooth muscle, adult, pool1",muscle,False,False,all_cage_medoids,canonical_tissue,muscle
+4992,CAGE:Krukenberg tumor cell line:HSKTC,CAGE,Krukenberg tumor cell line:HSKTC,krukenberg tumor cell line:hsktc,female reproductive,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+4681,"CAGE:cervix, adult, pool1",CAGE,"cervix, adult, pool1","cervix, adult, pool1",female reproductive,False,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+4937,CAGE:clear cell carcinoma cell line:JHOC-5,CAGE,clear cell carcinoma cell line:JHOC-5,clear cell carcinoma cell line:jhoc-5,female reproductive,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+4741,CAGE:epidermoid carcinoma cell line:Ca Ski,CAGE,epidermoid carcinoma cell line:Ca Ski,epidermoid carcinoma cell line:ca ski,female reproductive,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+5124,"CAGE:mesenchymal precursor cell - ovarian cancer left ovary,",CAGE,"mesenchymal precursor cell - ovarian cancer left ovary,","mesenchymal precursor cell - ovarian cancer left ovary,",connective tissues,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+5208,"CAGE:serous adenocarcinoma cell line:SK-OV-3-R, biol_",CAGE,"serous adenocarcinoma cell line:SK-OV-3-R, biol_","serous adenocarcinoma cell line:sk-ov-3-r, biol_",female reproductive,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+4995,CAGE:serous cystadenocarcinoma cell line:HTOA,CAGE,serous cystadenocarcinoma cell line:HTOA,serous cystadenocarcinoma cell line:htoa,female reproductive,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+5044,CAGE:small cell cervical cancer cell line:HCSC-1,CAGE,small cell cervical cancer cell line:HCSC-1,small cell cervical cancer cell line:hcsc-1,female reproductive,True,False,all_cage_medoids,gynecologic_override,non-uterine gynecologic
+4677,"CAGE:Universal RNA - Human Normal Tissues Biochain, pool1",CAGE,"Universal RNA - Human Normal Tissues Biochain, pool1","universal rna - human normal tissues biochain, pool1",other,False,False,all_cage_medoids,canonical_tissue,other
+5040,CAGE:anaplastic large cell lymphoma cell line:Ki-JK,CAGE,anaplastic large cell lymphoma cell line:Ki-JK,anaplastic large cell lymphoma cell line:ki-jk,other,True,False,all_cage_medoids,canonical_tissue,other
+4921,CAGE:argyrophil small cell carcinoma cell line:TC-YIK,CAGE,argyrophil small cell carcinoma cell line:TC-YIK,argyrophil small cell carcinoma cell line:tc-yik,other,True,False,all_cage_medoids,canonical_tissue,other
+5009,CAGE:hairy cell leukemia cell line:Mo,CAGE,hairy cell leukemia cell line:Mo,hairy cell leukemia cell line:mo,other,True,False,all_cage_medoids,canonical_tissue,other
+5016,CAGE:lymphangiectasia cell line:DS-1,CAGE,lymphangiectasia cell line:DS-1,lymphangiectasia cell line:ds-1,other,False,False,all_cage_medoids,canonical_tissue,other
+4723,CAGE:malignant trichilemmal cyst cell line:DJM-1,CAGE,malignant trichilemmal cyst cell line:DJM-1,malignant trichilemmal cyst cell line:djm-1,other,False,False,all_cage_medoids,canonical_tissue,other
+4943,CAGE:mucinous adenocarcinoma cell line:JHOM-1,CAGE,mucinous adenocarcinoma cell line:JHOM-1,mucinous adenocarcinoma cell line:jhom-1,other,True,False,all_cage_medoids,canonical_tissue,other
+4984,CAGE:neuroblastoma cell line:NH-12,CAGE,neuroblastoma cell line:NH-12,neuroblastoma cell line:nh-12,other,True,False,all_cage_medoids,canonical_tissue,other
+5017,CAGE:neuroepithelioma cell line:SK-N-MC,CAGE,neuroepithelioma cell line:SK-N-MC,neuroepithelioma cell line:sk-n-mc,other,True,False,all_cage_medoids,canonical_tissue,other
+4702,"CAGE:parietal lobe, adult, pool1",CAGE,"parietal lobe, adult, pool1","parietal lobe, adult, pool1",other,False,False,all_cage_medoids,canonical_tissue,other
+5283,"CAGE:parietal lobe, newborn,",CAGE,"parietal lobe, newborn,","parietal lobe, newborn,",other,False,False,all_cage_medoids,canonical_tissue,other
+4998,CAGE:peripheral neuroectodermal tumor cell line:KU-SN,CAGE,peripheral neuroectodermal tumor cell line:KU-SN,peripheral neuroectodermal tumor cell line:ku-sn,other,True,False,all_cage_medoids,canonical_tissue,other
+4825,CAGE:synovial sarcoma cell line:HS-SY-II,CAGE,synovial sarcoma cell line:HS-SY-II,synovial sarcoma cell line:hs-sy-ii,other,True,False,all_cage_medoids,canonical_tissue,other
+4954,"CAGE:umbilical cord, fetal,",CAGE,"umbilical cord, fetal,","umbilical cord, fetal,",other,False,True,all_cage_medoids,canonical_tissue,other
+4927,CAGE:embryonic pancreas cell line:1C3IKEI,CAGE,embryonic pancreas cell line:1C3IKEI,embryonic pancreas cell line:1c3ikei,pancreas,False,True,all_cage_medoids,canonical_tissue,pancreas
+4946,"CAGE:pancreas, adult,",CAGE,"pancreas, adult,","pancreas, adult,",pancreas,False,False,all_cage_medoids,canonical_tissue,pancreas
+4999,CAGE:pancreatic carcinoma cell line:NOR-P1,CAGE,pancreatic carcinoma cell line:NOR-P1,pancreatic carcinoma cell line:nor-p1,pancreas,True,False,all_cage_medoids,canonical_tissue,pancreas
+5148,"CAGE:Perineurial Cells,",CAGE,"Perineurial Cells,","perineurial cells,",peripheral nervous system,False,False,all_cage_medoids,canonical_tissue,peripheral nervous system
+4822,"CAGE:schwannoma cell line:HS-PSS, tech_",CAGE,"schwannoma cell line:HS-PSS, tech_","schwannoma cell line:hs-pss, tech_",peripheral nervous system,True,False,all_cage_medoids,canonical_tissue,peripheral nervous system
+5128,"CAGE:amniotic membrane cells,",CAGE,"amniotic membrane cells,","amniotic membrane cells,",placenta/fetal membranes,False,True,all_cage_medoids,canonical_tissue,placenta/fetal membranes
+4689,"CAGE:placenta, adult, pool1",CAGE,"placenta, adult, pool1","placenta, adult, pool1",placenta/fetal membranes,False,True,all_cage_medoids,canonical_tissue,placenta/fetal membranes
+5229,"CAGE:Fingernail (including nail plate, eponychium and hyponychium),",CAGE,"Fingernail (including nail plate, eponychium and hyponychium),","fingernail (including nail plate, eponychium and hyponychium),",skin,False,False,all_cage_medoids,canonical_tissue,skin
+4799,"CAGE:Keratinocyte - epidermal,",CAGE,"Keratinocyte - epidermal,","keratinocyte - epidermal,",skin,False,False,all_cage_medoids,canonical_tissue,skin
+4754,"CAGE:Sebocyte,",CAGE,"Sebocyte,","sebocyte,",skin,False,False,all_cage_medoids,canonical_tissue,skin
+4736,CAGE:epidermoid carcinoma cell line:A431,CAGE,epidermoid carcinoma cell line:A431,epidermoid carcinoma cell line:a431,skin,True,False,all_cage_medoids,canonical_tissue,skin
+5039,CAGE:keratoacanthoma cell line:HKA-1,CAGE,keratoacanthoma cell line:HKA-1,keratoacanthoma cell line:hka-1,skin,True,False,all_cage_medoids,canonical_tissue,skin
+4832,CAGE:melanoma cell line:G-361,CAGE,melanoma cell line:G-361,melanoma cell line:g-361,skin,True,False,all_cage_medoids,canonical_tissue,skin
+4970,"CAGE:skin, adult,",CAGE,"skin, adult,","skin, adult,",skin,False,False,all_cage_medoids,canonical_tissue,skin
+4941,CAGE:squamous cell carcinoma cell line:JHUS-nk1,CAGE,squamous cell carcinoma cell line:JHUS-nk1,squamous cell carcinoma cell line:jhus-nk1,skin,True,False,all_cage_medoids,canonical_tissue,skin
+4834,CAGE:gall bladder carcinoma cell line:TGBC14TKB,CAGE,gall bladder carcinoma cell line:TGBC14TKB,gall bladder carcinoma cell line:tgbc14tkb,urinary tract,True,False,all_cage_medoids,canonical_tissue,urinary tract
+4726,CAGE:gall bladder carcinoma cell line:TGBC2TKB,CAGE,gall bladder carcinoma cell line:TGBC2TKB,gall bladder carcinoma cell line:tgbc2tkb,urinary tract,True,False,all_cage_medoids,canonical_tissue,urinary tract
+5072,"CAGE:Endothelial Cells - Artery,",CAGE,"Endothelial Cells - Artery,","endothelial cells - artery,",vascular/endothelial,False,False,all_cage_medoids,canonical_tissue,vascular/endothelial
+5080,"CAGE:Hepatic Sinusoidal Endothelial Cells,",CAGE,"Hepatic Sinusoidal Endothelial Cells,","hepatic sinusoidal endothelial cells,",vascular/endothelial,False,False,all_cage_medoids,canonical_tissue,vascular/endothelial
+4870,"CAGE:Pericytes,",CAGE,"Pericytes,","pericytes,",vascular/endothelial,False,False,all_cage_medoids,canonical_tissue,vascular/endothelial
+4816,"CAGE:Smooth Muscle Cells - Coronary Artery,",CAGE,"Smooth Muscle Cells - Coronary Artery,","smooth muscle cells - coronary artery,",vascular/endothelial,False,False,all_cage_medoids,canonical_tissue,vascular/endothelial
+5165,"CAGE:vein, adult",CAGE,"vein, adult","vein, adult",vascular/endothelial,False,False,all_cage_medoids,canonical_tissue,vascular/endothelial

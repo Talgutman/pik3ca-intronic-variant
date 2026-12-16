@@ -1,0 +1,12 @@
+Field	Definition
+Expression	log2(RSEM normalized count + 1); one selected specimen per patient.
+Selection	Eligible primary (including blood-derived primary and additional new primary), then recurrent, then metastatic; ties resolved by full RNA barcode.
+Matching	One source RNA aliquot; DNA matched to the same GDC sample/vial. Different-vial-only matches, combined RNA records and scoped TCGA quality exclusions were excluded.
+Focal carrier	Focal G>C call recorded in matched DNA; no recorded call does not establish locus-level callability.
+Additional variants	All other recorded PIK3CA coding, splice and noncoding events in matched DNA. Coding assignment uses Variant_Classification, not placeholder protein positions.
+Canonical hotspots	E542K, E545K and H1047R; included within the all-other-variant exclusion.
+Co-mutation sensitivity	BRCA and LUSC; exclude additional variants from both groups without reselecting patients/specimens; BH across two tests.
+Main and sample-type-adjusted tests	One-sided label permutations of median difference; adjusted test permutes within sample type. Exact enumeration when feasible; otherwise 100000 permutations with plus-one P values. BH across 22 cohorts separately per analysis.
+Fisher combined tests	Raw one-sided cohort P values; all22 cohorts and a separate analysis excluding BRCA/LUSC.
+Quality notices	Exclusions scoped to affected case, sample or aliquot; detailed notice text and source URLs retained in Table 3k.
+Supplementary scope	Tables 3a-e: BRCA/LUSC specimen-matched co-mutation analysis; 3f-g: cohort tests/selected expression specimens; 3i: combined tests; 3j: specimen selection; 3k: source inclusion/exclusion audit.
