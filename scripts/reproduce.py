@@ -10,7 +10,7 @@ args=parser.parse_args()
 subprocess.run([sys.executable,str(R/'scripts/prepare_inputs.py'),'--check-supplementary'],check=True)
 env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1',MPLBACKEND='Agg',MPLCONFIGDIR=str(R/'results/.mplconfig'))
 steps=[]
-if args.all:steps+=['reproduce_tgi_bootstrap','reproduce_treatment_arms','select_hic_components','reproduce_chromatin','reproduce_chiapet','validate_results']
+if args.all:steps+=['reproduce_enformer_joint_test','reproduce_tgi_bootstrap','reproduce_treatment_arms','select_hic_components','reproduce_chromatin','reproduce_chiapet','validate_results']
 steps+=['figure1','figure3','figure4','figure5','figureS1','figureS2_S3']
 logs=R/'results/logs';logs.mkdir(parents=True,exist_ok=True)
 for step in steps:

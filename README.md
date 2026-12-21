@@ -1,6 +1,6 @@
 # PIK3CA intronic-variant manuscript code
 
-Version 1.0.0 accompanies *An intronic PIK3CA mutation is associated with increased PIK3CA expression and PI3K-dependent cancer cell growth*.
+Version 1.1.0 accompanies *An intronic PIK3CA mutation is associated with increased PIK3CA expression and PI3K-dependent cancer cell growth*.
 
 Repository: https://github.com/Talgutman/pik3ca-intronic-variant
 
@@ -34,7 +34,9 @@ The retrieval script verifies the frozen SHA256 before installing the file. No d
 
 ## Validation and version history
 
-The December 15 baseline passed 59 public numerical checks and reproduced seven public-input figures with identical pixels; the controlled-input check was NOT_RUN. The final revision restores Figure 1 typography and updates release packaging without changing numerical results. Figure 1 was regenerated and inspected; the remaining figures and analysis inputs were preserved. The reported between-clone TGI P values use Holm correction across all four drug-dose contrasts (`p_holm_four`).
+Version 1.1.0 adds the combined Enformer test and updates the expected checksum for Supplementary Data S1. Run `python scripts/reproduce_enformer_joint_test.py` to calculate the four ranks and Fisher statistic for each variant from the bundled Enformer profiles. The script writes `results/enformer/joint_variant_scores.tsv` and reports an empirical combined P value of 54/1,001 (0.054). This test also runs with `--all`.
+
+The December 15 baseline passed 59 public numerical checks and reproduced seven public-input figures with identical pixels; the controlled-input check was NOT_RUN. Version 1.0.0 restored Figure 1 typography and updated release packaging without changing numerical results. Figure 1 was regenerated and inspected; the remaining figures and analysis inputs were preserved. The reported between-clone TGI P values use Holm correction across all four drug-dose contrasts (`p_holm_four`).
 
 This repository starts with a fresh final snapshot. It contains no prior private Git history, controlled individual records, mutation-linked expression values, specimen audits or carrier-ID lists. The release archive excludes version-control history and local caches.
 
