@@ -52,7 +52,7 @@ def correlation():
                          'move it aside before downloading the frozen release.')
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix(destination.suffix + '.part')
-    request = urllib.request.Request(record['url'], headers={'User-Agent': 'PIK3CA-reproduction/1.1.0'})
+    request = urllib.request.Request(record['url'], headers={'User-Agent': 'PIK3CA-reproduction/1.2.0'})
     with urllib.request.urlopen(request, timeout=120) as response, temporary.open('wb') as handle:
         shutil.copyfileobj(response, handle)
     if temporary.stat().st_size != record['bytes'] or sha256(temporary) != record['sha256']:

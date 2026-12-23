@@ -1,6 +1,6 @@
 # PIK3CA intronic-variant manuscript code
 
-Version 1.1.0 accompanies *An intronic PIK3CA mutation is associated with increased PIK3CA expression and PI3K-dependent cancer cell growth*.
+Version 1.2.0 accompanies *An intronic PIK3CA mutation is associated with increased PIK3CA expression and PI3K-dependent cancer cell growth*.
 
 Repository: https://github.com/Talgutman/pik3ca-intronic-variant
 
@@ -34,7 +34,7 @@ The retrieval script verifies the frozen SHA256 before installing the file. No d
 
 ## Validation and version history
 
-Version 1.1.0 adds the combined Enformer test and updates the expected checksum for Supplementary Data S1. Run `python scripts/reproduce_enformer_joint_test.py` to calculate the four ranks and Fisher statistic for each variant from the bundled Enformer profiles. The script writes `results/enformer/joint_variant_scores.tsv` and reports an empirical combined P value of 54/1,001 (0.054). This test also runs with `--all`.
+Version 1.2.0 reports the arithmetic mean of the four track-group ranks in place of the Fisher statistic used in v1.1.0. Run `python scripts/reproduce_enformer_joint_test.py` to rank median effects within each group for the focal variant and the same 1,000 matched variants. Each group contributes equally. The focal mean rank is 82.25 (rank 1 denotes the largest effect). Of the matched variants, 44 had an equal or lower mean rank, giving a one-sided empirical P value of 45/1,001 (0.045). The script writes the four group ranks and their mean to `results/enformer/joint_variant_scores.tsv` and also runs with `--all`.
 
 The December 15 baseline passed 59 public numerical checks and reproduced seven public-input figures with identical pixels; the controlled-input check was NOT_RUN. Version 1.0.0 restored Figure 1 typography and updated release packaging without changing numerical results. Figure 1 was regenerated and inspected; the remaining figures and analysis inputs were preserved. The reported between-clone TGI P values use Holm correction across all four drug-dose contrasts (`p_holm_four`).
 

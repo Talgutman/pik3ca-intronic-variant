@@ -9,7 +9,7 @@ See CONTROLLED_DATA_ACCESS.md for authorization, input schemas, secure execution
 Published summary statistics are distinguished from individual carrier records. Public source terms remain applicable, and original project code and author-generated data are covered by LICENSE for all noncommercial use.
 
 ## Additional reproduction steps
-- `python scripts/reproduce_enformer_joint_test.py` reproduces the four-comparison empirical combined P value from the public Enformer profiles and writes the per-variant scores reported in Supplementary Data S1.
+- `python scripts/reproduce_enformer_joint_test.py` reproduces the one-sided empirical P value for the mean rank across the four track groups from the public Enformer profiles and writes the per-variant ranks and their means reported in Supplementary Data S1.
 - `python scripts/select_hic_components.py` reconstructs the 578 selected MAPQ-30 components from frozen metadata for the 2,048-file catalog, without using contact counts.
 - `python scripts/reproduce_chromatin.py` recombines raw regional counts and reproduces the 194-group primary result, three focused tests, all 15 sensitivity summaries and 722 sensitivity group records.
 - `python scripts/reproduce_chiapet.py` verifies the two focused promoter/cCRE overlaps. With `--bedpe-dir PATH`, it selects the focused loops from the released BEDPE files and verifies membership of all contextual plotted records. It does not call loops from sequencing reads.

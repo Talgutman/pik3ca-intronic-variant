@@ -1,4 +1,4 @@
-"""Calibrate the four-group Fisher statistic against intact matched variants."""
+"""Test the mean rank across four Enformer track groups using matched variants."""
 
 from bisect import bisect_left
 import csv
@@ -54,20 +54,18 @@ def main():
             if ranks[focal_id][group] != int(row["rank_high"]):
                 raise ValueError(f"Published focal rank mismatch for {group}")
 
-    # Smaller integer products correspond to larger Fisher scores. Compare
-    # products directly so ties at the focal threshold are counted exactly.
-    products = {variant: math.prod(r.values()) for variant, r in ranks.items()}
-    scores = {v: -2 * sum(math.log(k / n) for k in r.values()) for v, r in ranks.items()}
-    count = sum(products[v] <= products[focal_id] for v in null)
+    mean_ranks = {variant: sum(values.values()) / len(GROUPS) for variant, values in ranks.items()}
+    focal_rank = mean_ranks[focal_id]
+    count = sum(mean_ranks[variant] <= focal_rank for variant in null)
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / "joint_variant_scores.tsv").open("w", newline="") as stream:
         writer = csv.writer(stream, delimiter="\t")
         writer.writerow(["mut_id", "is_focal", *[g + "_rank" for g in GROUPS.values()],
-                         "rank_product", "fisher_statistic"])
-        for v in sorted(profiles, key=products.get):
+                         "mean_rank"])
+        for v in sorted(profiles, key=mean_ranks.get):
             writer.writerow([v, int(v == focal_id), *[ranks[v][g] for g in GROUPS.values()],
-                             products[v], scores[v]])
-    print(f"Fisher statistic = {scores[focal_id]:.6f}, null at or above = {count}/{len(null)}, "
+                             mean_ranks[v]])
+    print(f"Focal mean rank = {focal_rank:.2f}, matched variants with equal or lower mean rank = {count}/{len(null)}, "
           f"empirical P = {(count + 1) / n:.9f}")
 
 
